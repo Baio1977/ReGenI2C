@@ -74,7 +74,7 @@ jobs:
           if-no-files-found: error
 
       - name: Publish Pre-release in Releases Section
-        if: github.event_name == 'push' && github.ref_type == 'branch' && github.ref != 'refs/heads/main' && github.ref != 'refs/heads/master'
+        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref_type == 'branch' && github.ref != 'refs/heads/main' && github.ref != 'refs/heads/master'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
