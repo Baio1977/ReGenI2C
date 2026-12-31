@@ -2,6 +2,8 @@
 
 # ReGenI2C 1.0.0
 
+🇬🇧 **English** · 🇮🇹 **[Leggi il README in italiano](README_IT.md)**
+
 **Next-Generation macOS I2C Touchpad & Touchscreen Patcher, ACPI Toolkit & Kernel Debugger**
 
 [![Repositories](https://img.shields.io/badge/Repositories-Baio1977-informational?style=for-the-badge&logo=apple&logoColor=white&color=2ea44f)](https://github.com/Baio1977)
