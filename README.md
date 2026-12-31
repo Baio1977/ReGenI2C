@@ -1,6 +1,6 @@
 <div align="center">
 
-# GenI2C 2.0
+# ReGenI2C 1.0.0
 
 **Next-Generation macOS I2C Touchpad & Touchscreen Patcher, ACPI Toolkit & Kernel Debugger**
 
@@ -24,24 +24,24 @@
 ---
 
 <details>
-<summary><strong>Overview & Fork Evolution (v1.4 -> v2.0)</strong></summary>
+<summary><strong>Overview & Project History</strong></summary>
 
 <br>
 
-**GenI2C 2.0** is a native macOS utility (**macOS 11.0+**, Universal `arm64` + `x86_64`) for **VoodooI2C** ACPI patching, `.aml` batch disassembly, OpenCore binary renames, and universal I2C/USB kernel diagnostics. The bundled `iasl` and `maclog` tools are Intel binaries and require Rosetta on Apple Silicon.
+**ReGenI2C 1.0.0** is a native macOS utility (**macOS 11.0+**, Universal `arm64` + `x86_64`) for **VoodooI2C** ACPI patching, `.aml` batch disassembly, OpenCore binary renames, and universal I2C/USB kernel diagnostics. The bundled `iasl` and `maclog` tools are Intel binaries and require Rosetta on Apple Silicon.
 
-- **v2.0 — Universal Telemetry, Sleep/Wake Health & AlpsHID v2.0.0 Synergy:**
+- **v1.0.0 (ReGenI2C) — Universal Telemetry, Sleep/Wake Health & AlpsHID v2.0.0 Synergy:**
   - Added `Transport` (`I2C` vs `USB`) and `LocationID` reporting for HID-over-I2C and HID-over-USB input devices.
   - Added decoded **HID Collections** (`Pointer`, `Mouse`, `Keyboard`, `TouchPad`, `TouchScreen`, `Pen/Stylus`), **TrackPoint** button inspection, and **VoodooInput Stack** status (`Simulator`, `Actuator`, `AppleMT2Driver`).
   - Added **Sleep/Wake & Power Management Health** tracking (`CurrentPowerState` chain, current-boot `pmset` events via `kern.boottime`, and post-wake kext recovery logs).
   - Updated unified log predicates to capture `com.baio1977.AlpsHID`, `com.blankmac.AlpsHID`, and `com.alexandred.Voodoo*` subsystems.
   - **Generic Multi-Bus & Dual-Device I2C HID Detection:** Added objective ACPI device scoring (`_HID`, active `HID2`, valid non-zero `I2cSerialBus` address) to automatically select genuine I2C controllers over disabled OEM stubs across `I2C0..I2C7`, expanded Touchscreen classification (`TCS*`, `TSC*`, `TCP*`, `TPHD`), and added companion Touchpad + Touchscreen SSDT generation.
   - **Cross-Bus `I2CM(...)` & `External` Compilation Hardening:** Fixed OEM cross-bus `I2CM` path resolution (e.g., Dell G15 5510), scope-safe `External` symbol declarations (`BID`, `GPDI`), ISO-Latin-1 `.dsl` fallback decoding, and Xcode 16+ / macOS 15+ Universal CI build compatibility.
-- **v2.0 — macOS 11.0+ Modernization, Tooltips & Zipped Debug Bundle:**
+- **Earlier GenI2C lineage — macOS 11.0+ Modernization, Tooltips & Zipped Debug Bundle:**
   - Raised minimum deployment target to macOS 11.0 with `unifiedCompact` toolbar, multi-language hover tooltips, auto-updater, and zipped `GenI2C-Debug` bundles.
-- **v2.0 — Live BIOS Mode, `ACPIRename` Engine & Skylake/Modern Fixes:**
+- **Earlier GenI2C lineage — Live BIOS Mode, `ACPIRename` Engine & Skylake/Modern Fixes:**
   - Added one-click `OC-ACPI-Patch.plist` export, Live `IOACPIPlane` scanning, strict `DSDT.dsl` validation, Skylake LPSS power fixes, `PC00`/`GNUM()` support, and 5-language localizations (`EN`, `IT`, `ES`, `RU`, `ZH-Hans`).
-- **v1.4 - v1.5 — Localization & Core Hardening:**
+- **Earlier GenI2C lineage (v1.4 - v1.5) — Localization & Core Hardening:**
   - Added Italian localization (`it.lproj`), 14th Gen CPU detection, and duplicate LPSS kext checks.
 
 </details>
@@ -153,7 +153,7 @@ Released under the [MIT License](/LICENSE).
 - **http://patorjk.com** — ASCII Art font `Impossible`
 
 ### GenI2C Fork Maintainers & Contributors (2024–2026)
-- **[Baio1977](https://github.com/Baio1977)** — Fork maintainer, **GenI2C 2.0** architecture, OpenCore `ACPIRename` integration, **AlpsHID** synergy, Universal I2C/USB & Sleep/Wake Kernel Debug suite, UI overhaul, and multi-language localizations (`EN`, `IT`, `ES`, `RU`, `ZH-Hans`)
+- **[Baio1977](https://github.com/Baio1977)** — Fork maintainer, **ReGenI2C 1.0.0** architecture, OpenCore `ACPIRename` integration, **AlpsHID** synergy, Universal I2C/USB & Sleep/Wake Kernel Debug suite, UI overhaul, and multi-language localizations (`EN`, `IT`, `ES`, `RU`, `ZH-Hans`)
 - **Massimiliano** [(@mbarbierato)](https://github.com/mbarbierato) — Core support and collaboration
 - **Lorys89** [(@Lorys89)](https://github.com/Lorys89) — Development, testing, and technical contributions
 

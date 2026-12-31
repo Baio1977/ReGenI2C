@@ -1,9 +1,9 @@
-# GenI2C 2.0 — Полное руководство пользователя
+# ReGenI2C 1.0.0 — Полное руководство пользователя
 
 > **Языки:** [English](GUIDE_EN.md) · [Italiano](GUIDE_IT.md) · [Español](GUIDE_ES.md) · **Русский** · [← Назад к README](../README.md)
 
 ## 1. Обзор
-**GenI2C 2.0** — нативная утилита macOS для настройки, диагностики и отладки тачпадов и сенсорных экранов I2C на базе **VoodooI2C** в **OpenCore** и **Clover**. Встроенным инструментам `iasl` и `maclog` требуется Rosetta на Apple Silicon.
+**ReGenI2C 1.0.0** — нативная утилита macOS для настройки, диагностики и отладки тачпадов и сенсорных экранов I2C на базе **VoodooI2C** в **OpenCore** и **Clover**. Встроенным инструментам `iasl` и `maclog` требуется Rosetta на Apple Silicon.
 
 ## 2. Вкладка 1 — Инфо I2C (Телеметрия в реальном времени)
 Опрашивает `sysctl`, `kextstat` и `IORegistry`: **Модель ЦП**, **Статус VoodooI2C**, **Сателлиты** (`VoodooI2CHID`, **`AlpsHID`**, `VoodooI2CELAN`, `VoodooI2CSynaptics`, `VoodooI2CFTE`, `VoodooI2CAtmelMXT`, `VoodooI2CUPDDEngine`, `VoodooI2CGoodix`), **Зависимости** (`VoodooGPIO`, `VoodooInput`, `VoodooI2CServices`), **Путь ACPI**, **HID VID/PID**, **Частота шины (`kHz`)** и **Блокировка `AppleIntelLpssI2C`**.

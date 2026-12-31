@@ -1,5 +1,5 @@
 ====================================================================
-GenI2C [V2.0] — Benchmark Completo Su Tutti i DSDT
+ReGenI2C [V1.0.0] — Benchmark Completo Su Tutti i DSDT
 ====================================================================
 
 [PASS] ACER_A515-52G_Whiskylake_DSDT

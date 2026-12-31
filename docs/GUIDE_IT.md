@@ -1,9 +1,9 @@
-# GenI2C 2.0 — Guida Completa all'Uso
+# ReGenI2C 1.0.0 — Guida Completa all'Uso
 
 > **Lingue:** [English](GUIDE_EN.md) · **Italiano** · [Español](GUIDE_ES.md) · [Русский](GUIDE_RU.md) · [← Torna al README](../README.md)
 
 ## 1. Panoramica
-**GenI2C 2.0** è un'utility nativa macOS per configurare, diagnosticare e fare debug di trackpad e touchscreen I2C basati su **VoodooI2C** con **OpenCore** e **Clover**. Su Apple Silicon gli strumenti inclusi `iasl` e `maclog` richiedono Rosetta.
+**ReGenI2C 1.0.0** è un'utility nativa macOS per configurare, diagnosticare e fare debug di trackpad e touchscreen I2C basati su **VoodooI2C** con **OpenCore** e **Clover**. Su Apple Silicon gli strumenti inclusi `iasl` e `maclog` richiedono Rosetta.
 
 ## 2. Scheda 1 — Info I2C (Telemetria Live)
 Interroga `sysctl`, `kextstat` e `IORegistry` in tempo reale:

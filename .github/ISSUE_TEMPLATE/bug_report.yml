@@ -14,7 +14,7 @@ body:
     id: version
     attributes:
       label: "GenI2C & macOS Version"
-      placeholder: "es. GenI2C V2.0 - macOS Sequoia 15.x"
+      placeholder: "es. ReGenI2C V1.0.0 - macOS Sequoia 15.x"
     validations:
       required: true
   - type: textarea
