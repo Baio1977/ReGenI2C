@@ -2,15 +2,13 @@ name: CI
 
 on:
   push:
-    paths-ignore:
-      - '**.md'
-      - 'LICENSE'
-      - '.gitignore'
+    paths:
+      - 'GenI2C/**'
+      - 'GenI2C.xcodeproj/**'
   pull_request:
-    paths-ignore:
-      - '**.md'
-      - 'LICENSE'
-      - '.gitignore'
+    paths:
+      - 'GenI2C/**'
+      - 'GenI2C.xcodeproj/**'
   workflow_dispatch:
   release:
     types: [published]
