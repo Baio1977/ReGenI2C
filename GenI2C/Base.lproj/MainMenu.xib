@@ -1,0 +1,1947 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="22505" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="22505"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="NSApplication">
+            <connections>
+                <outlet property="delegate" destination="Voe-Tx-rLC" id="GzC-gU-4Uq"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <customObject id="Voe-Tx-rLC" customClass="AppDelegate" customModule="GenI2C" customModuleProvider="target">
+            <connections>
+                <outlet property="AMLPath" destination="LZn-sL-AWv" id="YkG-kZ-Jqj"/>
+                <outlet property="APICPinText" destination="iYC-de-U4q" id="gBk-pb-14O"/>
+                <outlet property="About" destination="QIj-Cq-EPG" id="avZ-e9-3fg"/>
+                <outlet property="CPUModelLabel" destination="XZ7-Jk-fRV" id="xVC-CF-QwE"/>
+                <outlet property="DSDTPath" destination="kRr-hl-DHU" id="iLV-IF-aZh"/>
+                <outlet property="Decomplie" destination="Pt5-yv-gr8" id="jE7-gg-kdZ"/>
+                <outlet property="DeviceName" destination="b5P-D1-bnM" id="pIJ-sd-uqT"/>
+                <outlet property="DeviceNameLabel" destination="V8c-79-DsL" id="cDG-yt-DAc"/>
+                <outlet property="Diagnosis" destination="X5W-ld-mUw" id="ycZ-Al-A0E"/>
+                <outlet property="DiagnosisScrollView" destination="l9S-13-MO3" id="A24-bo-Soz"/>
+                <outlet property="Disassembler" destination="h9o-BY-Bje" id="3dj-z7-qNc"/>
+                <outlet property="DisassemblerVerbose" destination="aZX-d5-EDk" id="pOl-Ct-u9V"/>
+                <outlet property="ErrorLabel" destination="gTR-Mi-rhh" id="KiO-LH-Z6Y"/>
+                <outlet property="Gen4ThisComputer" destination="yt7-la-tCu" id="eMD-b7-S5S"/>
+                <outlet property="GenSSDTTab" destination="bbV-03-1OX" id="arK-cf-ih7"/>
+                <outlet property="GenStep2" destination="PEA-LU-tIc" id="3Qk-e3-iqZ"/>
+                <outlet property="GenStep4" destination="pDx-2o-UMt" id="Y1k-nr-pQj"/>
+                <outlet property="IONameLabel" destination="jlh-jV-O4e" id="Igf-jh-eiu"/>
+                <outlet property="Indicator1" destination="0uq-GA-iK0" id="gyH-FO-6Oe"/>
+                <outlet property="Indicator2" destination="F68-zW-qt0" id="TfM-dh-SYg"/>
+                <outlet property="Indicator3" destination="pAr-za-x0S" id="PDx-jQ-yxc"/>
+                <outlet property="Indicator4" destination="NGC-5x-9JY" id="uOl-9g-fEO"/>
+                <outlet property="Indicator5" destination="1m8-CX-r93" id="VdJ-YR-inb"/>
+                <outlet property="Indicator6" destination="hfa-xU-8ua" id="7BX-zt-GGS"/>
+                <outlet property="Information" destination="PHJ-AI-Dzw" id="g2h-zW-0X2"/>
+                <outlet property="InputAPICPin" destination="6pp-Al-9XI" id="CyC-yZ-fKt"/>
+                <outlet property="IssueLabel" destination="9EO-Vm-nST" id="M7P-Qu-WjJ"/>
+                <outlet property="MainTab" destination="2zk-3Y-aNv" id="dHY-JD-FSp"/>
+                <outlet property="ModeLabel" destination="Bn3-SP-vYy" id="ych-be-G6v"/>
+                <outlet property="Next1" destination="5CX-x3-MYO" id="rJ4-I8-S99"/>
+                <outlet property="Next2" destination="YBE-Z7-fHr" id="npG-Ey-8pz"/>
+                <outlet property="Next3" destination="HnQ-cX-7gd" id="BgB-Xh-08d"/>
+                <outlet property="Next4" destination="Cez-Eg-fUF" id="Ds6-cR-pRD"/>
+                <outlet property="PinLabel" destination="pZe-dB-UnE" id="3tl-Ig-kBK"/>
+                <outlet property="RenameLabel" destination="MRg-3M-lAe" id="cPY-Ge-WVR"/>
+                <outlet property="SatelliteLabel" destination="Zoo-Ll-Dlc" id="DjG-Fr-fCk"/>
+                <outlet property="ScopeRadio0" destination="Hpj-3e-gsU" id="fEL-kA-Oxg"/>
+                <outlet property="ScopeRadio1" destination="8OW-zW-mDL" id="Kic-ho-ZYG"/>
+                <outlet property="ScopeRadio2" destination="jci-Nv-Lrp" id="IsA-GB-GiX"/>
+                <outlet property="ScopeRadio3" destination="7Ii-Am-d8H" id="GIL-3R-Pul"/>
+                <outlet property="SelectDeviceView" destination="D4j-O5-do9" id="uac-5S-Leh"/>
+                <outlet property="State1" destination="xTO-ov-9Q5" id="J03-ch-ROz"/>
+                <outlet property="State2" destination="sg9-gv-ZJM" id="I3v-aY-21b"/>
+                <outlet property="State3" destination="DEW-9e-mH8" id="QEg-uS-NGC"/>
+                <outlet property="State4" destination="pJJ-xr-NPr" id="FpZ-gG-Fze"/>
+                <outlet property="State5" destination="qyW-ws-Yjt" id="4So-nl-8Xe"/>
+                <outlet property="State6" destination="qgT-Xa-LoD" id="txQ-Bp-sOh"/>
+                <outlet property="StateLabel" destination="QBC-Y3-9T4" id="YfV-eA-V1x"/>
+                <outlet property="TabView" destination="FFA-If-dZJ" id="i9M-Kd-QR6"/>
+                <outlet property="VerboseTextView" destination="axz-RV-WcV" id="Fks-DL-Vu3"/>
+                <outlet property="VerboseWindow" destination="DXU-yX-phH" id="92r-rB-2MS"/>
+                <outlet property="Version" destination="E3N-e7-Y56" id="jnD-nB-XqV"/>
+                <outlet property="VersionLabel" destination="omV-Z0-nk7" id="cFl-4g-7tU"/>
+                <outlet property="Warning" destination="K6P-36-7Hx" id="NtG-Wf-13M"/>
+                <outlet property="mainWindow" destination="QvC-M9-y7g" id="Fj9-mi-wX8"/>
+                <outlet property="window" destination="QvC-M9-y7g" id="gIp-Ho-8D9"/>
+            </connections>
+        </customObject>
+        <customObject id="YLy-65-1bz" customClass="NSFontManager"/>
+        <menu title="Main Menu" systemMenu="main" id="AYu-sK-qS6">
+            <items>
+                <menuItem title="GenI2C" id="1Xt-HY-uBw">
+                    <modifierMask key="keyEquivalentModifierMask"/>
+                    <menu key="submenu" title="GenI2C" systemMenu="apple" id="uQy-DD-JDr">
+                        <items>
+                            <menuItem title="About GenI2C" id="5kV-Vb-QxS">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="orderFrontStandardAboutPanel:" target="-1" id="Exp-CZ-Vem"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Check for Updates…" id="BA1-0U-PD1">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="checkForUpdates:" target="Voe-Tx-rLC" id="BA1-0U-PD2"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="VOq-y0-SEH"/>
+                            <menuItem title="Preferences…" keyEquivalent="," id="BOF-NM-1cW"/>
+                            <menuItem isSeparatorItem="YES" id="4je-JR-u6R"/>
+                            <menuItem title="Hide GenI2C" keyEquivalent="h" id="Olw-nP-bQN">
+                                <connections>
+                                    <action selector="hide:" target="-1" id="PnN-Uc-m68"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Hide Others" keyEquivalent="h" id="Vdr-fp-XzO">
+                                <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                <connections>
+                                    <action selector="hideOtherApplications:" target="-1" id="VT4-aY-XCT"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Show All" id="Kd2-mp-pUS">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="unhideAllApplications:" target="-1" id="Dhg-Le-xox"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="kCx-OE-vgT"/>
+                            <menuItem title="Quit GenI2C" keyEquivalent="q" id="4sb-4s-VLi">
+                                <connections>
+                                    <action selector="terminate:" target="-1" id="Te7-pn-YzF"/>
+                                </connections>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+                <menuItem title="Debug" id="EtM-9Z-Ufx" userLabel="Debug">
+                    <modifierMask key="keyEquivalentModifierMask"/>
+                    <menu key="submenu" title="Debug" showsStateColumn="NO" id="24A-CK-84k" userLabel="Debug">
+                        <items>
+                            <menuItem title="GenI2C Verbose" id="Vp3-KO-htH">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="OpenVerbose:" target="Voe-Tx-rLC" id="6c6-2z-F3w"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem isSeparatorItem="YES" id="vr0-vm-Bs7"/>
+                            <menuItem title="VoodooI2C Log" id="O5R-5K-mTb">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="OpenMacLog:" target="Voe-Tx-rLC" id="tY0-F1-uPW"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Save VoodooI2C Log" id="Gug-MU-563">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="SaveLog:" target="Voe-Tx-rLC" id="7TP-HM-zzf"/>
+                                </connections>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+                <menuItem title="Help" id="wpr-3q-Mcd">
+                    <modifierMask key="keyEquivalentModifierMask"/>
+                    <menu key="submenu" title="Help" systemMenu="help" id="F2S-fz-NVQ">
+                        <items>
+                            <menuItem title="GenI2C Help" keyEquivalent="?" id="FKE-Sm-Kum">
+                                <connections>
+                                    <action selector="showHelp:" target="-1" id="y7X-2Q-9no"/>
+                                </connections>
+                            </menuItem>
+                            <menuItem title="Feedback" id="ILF-f2-fBf">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <connections>
+                                    <action selector="Feedback:" target="Voe-Tx-rLC" id="kVw-U0-3UM"/>
+                                </connections>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </menuItem>
+            </items>
+            <point key="canvasLocation" x="127" y="429"/>
+        </menu>
+        <window title="GenI2C" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" animationBehavior="default" id="QvC-M9-y7g">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
+            <rect key="contentRect" x="300" y="400" width="621" height="360"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1055"/>
+            <value key="minSize" type="size" width="621" height="360"/>
+            <value key="maxSize" type="size" width="621" height="360"/>
+            <view key="contentView" id="EiT-Mj-1SZ">
+                <rect key="frame" x="0.0" y="0.0" width="621" height="360"/>
+                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                <subviews>
+                    <tabView fixedFrame="YES" type="noTabsNoBorder" translatesAutoresizingMaskIntoConstraints="NO" id="2zk-3Y-aNv" userLabel="TabView">
+                        <rect key="frame" x="-2" y="0.0" width="710" height="360"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <font key="font" metaFont="system"/>
+                        <tabViewItems>
+                            <tabViewItem label="Tab" identifier="" id="PHJ-AI-Dzw" userLabel="Information">
+                                <view key="view" id="6h2-he-Jk2">
+                                    <rect key="frame" x="0.0" y="0.0" width="696" height="360"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                    <subviews>
+                                        <box fixedFrame="YES" title="VoodooI2C Information" translatesAutoresizingMaskIntoConstraints="NO" id="YzL-xq-EYQ">
+                                            <rect key="frame" x="17" y="29" width="676" height="319"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                            <view key="contentView" id="i3t-iY-T41">
+                                                <rect key="frame" x="4" y="5" width="561" height="297"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="XZ7-Jk-fRV">
+                                                        <rect key="frame" x="18" y="260" width="404" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="CPU Model : " id="IUm-ef-E7f">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="QBC-Y3-9T4">
+                                                        <rect key="frame" x="18" y="230" width="404" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="VoodooI2C State : " id="esc-Pi-Nfi">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="omV-Z0-nk7" userLabel="VoodooI2C Version :">
+                                                        <rect key="frame" x="18" y="200" width="404" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="VoodooI2C Version : " id="CDj-j9-PJU">
+                                                            <font key="font" usesAppearanceFont="YES"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Zoo-Ll-Dlc">
+                                                        <rect key="frame" x="18" y="170" width="406" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="Satellite : " id="GS8-oH-Max">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="jlh-jV-O4e">
+                                                        <rect key="frame" x="18" y="140" width="404" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="IOName : " id="V4f-Qe-gWm">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="V8c-79-DsL">
+                                                        <rect key="frame" x="18" y="110" width="404" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="DeviceName : " id="Mlh-cb-Dhv">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Bn3-SP-vYy">
+                                                        <rect key="frame" x="18" y="80" width="404" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="Mode : " id="c3K-he-8WT">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="pZe-dB-UnE">
+                                                        <rect key="frame" x="18" y="50" width="404" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" id="GBw-pf-gq3">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                </subviews>
+                                            </view>
+                                            <font key="titleFont" metaFont="system"/>
+                                        </box>
+                                    </subviews>
+                                </view>
+                            </tabViewItem>
+                            <tabViewItem label="View" identifier="" id="bbV-03-1OX" userLabel="GenSSDT">
+                                <view key="view" id="XCH-jh-Tg0">
+                                    <rect key="frame" x="0.0" y="0.0" width="696" height="360"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                    <subviews>
+                                        <tabView fixedFrame="YES" type="noTabsNoBorder" translatesAutoresizingMaskIntoConstraints="NO" id="FFA-If-dZJ">
+                                            <rect key="frame" x="1" y="0.0" width="602" height="360"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                            <font key="font" metaFont="system"/>
+                                            <tabViewItems>
+                                                <tabViewItem label="1" identifier="" id="Ltf-1y-wwP">
+                                                    <view key="view" id="uJQ-2U-CmX">
+                                                        <rect key="frame" x="0.0" y="0.0" width="602" height="360"/>
+                                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                        <subviews>
+                                                            <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="sXs-r6-jOX">
+                                                                <rect key="frame" x="18" y="320" width="189" height="32"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="push" title="Choose your DSDT file..." bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="gtS-qK-5m4">
+                                                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="SelectDSDTButtom:" target="Voe-Tx-rLC" id="9sE-t0-UgU"/>
+                                                                </connections>
+                                                            </button>
+                                                            <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="kRr-hl-DHU">
+                                                                <rect key="frame" x="18" y="280" width="564" height="22"/>
+                                                                <autoresizingMask key="autoresizingMask"/>
+                                                                <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" sendsActionOnEndEditing="YES" borderStyle="bezel" drawsBackground="YES" id="PkE-qj-qPv">
+                                                                    <font key="font" metaFont="system"/>
+                                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                                </textFieldCell>
+                                                            </textField>
+                                                            <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="yt7-la-tCu">
+                                                    <connections>
+                                                        <action selector="Gen4ThisComputerAction:" target="Voe-Tx-rLC" id="act-33e8ef89"/>
+                                                    </connections>
+                                                                <rect key="frame" x="18" y="240" width="238" height="18"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="check" title="Generate patches for this computer" bezelStyle="regularSquare" imagePosition="left" enabled="NO" inset="2" id="gud-Qp-KhU">
+                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                            </button>
+                                                            <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Ndn-6D-f7e">
+                                                                <rect key="frame" x="18" y="145" width="444" height="67"/>
+                                                                <autoresizingMask key="autoresizingMask"/>
+                                                                <textFieldCell key="cell" lineBreakMode="clipping" id="9EO-Vm-nST">
+                                                                    <font key="font" metaFont="system"/>
+                                                                    <color key="textColor" name="systemRedColor" catalog="System" colorSpace="catalog"/>
+                                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                                </textFieldCell>
+                                                            </textField>
+                                                            <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="5CX-x3-MYO">
+                                                                <rect key="frame" x="520" y="13" width="69" height="32"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="push" title="Next" bezelStyle="rounded" alignment="center" enabled="NO" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="eJg-jF-yQq">
+                                                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="Next1:" target="Voe-Tx-rLC" id="Wa1-3L-KWv"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                    </view>
+                                                </tabViewItem>
+                                                <tabViewItem label="2" identifier="" id="PEA-LU-tIc">
+                                                    <view key="view" id="9U2-N1-s5z">
+                                                        <rect key="frame" x="0.0" y="0.0" width="602" height="360"/>
+                                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                        <subviews>
+                                                            <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="unt-Br-tfl">
+                                                                <rect key="frame" x="18" y="320" width="100" height="19"/>
+                                                                <autoresizingMask key="autoresizingMask"/>
+                                                                <textFieldCell key="cell" lineBreakMode="clipping" title="Device Name:" id="3Db-28-oZ1">
+                                                                    <font key="font" metaFont="system" size="15"/>
+                                                                    <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                                </textFieldCell>
+                                                            </textField>
+                                                            <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="b5P-D1-bnM">
+                                                                <rect key="frame" x="18" y="270" width="96" height="22"/>
+                                                                <autoresizingMask key="autoresizingMask"/>
+                                                                <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" borderStyle="bezel" drawsBackground="YES" id="99o-LF-jgs">
+                                                                    <font key="font" metaFont="system"/>
+                                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                                </textFieldCell>
+                                                                <connections>
+                                                                    <outlet property="delegate" destination="Voe-Tx-rLC" id="hxd-sN-6Ow"/>
+                                                                </connections>
+                                                            </textField>
+                                                            <popUpButton verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="dev-Pop-UpB">
+                                                                <rect key="frame" x="126" y="267" width="230" height="25"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <popUpButtonCell key="cell" type="push" title="Common ACPI Names..." bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" imageScaling="proportionallyDown" inset="2" selectedItem="dev-Itm-000" id="dev-Cel-UpB">
+                                                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                                                    <font key="font" metaFont="menu"/>
+                                                                    <menu key="menu" id="dev-Men-UpB">
+                                                                        <items>
+                                                                            <menuItem title="Common ACPI Names..." state="on" enabled="NO" id="dev-Itm-000"/>
+                                                                            <menuItem title="TPD0 (Dell / HP / Lenovo / Acer)" toolTip="Most common I2C Touchpad ACPI name (Dell XPS/Inspiron, Lenovo ThinkPad/IdeaPad, Acer, HP)" id="dev-Itm-001"/>
+                                                                            <menuItem title="TPD1 (Secondary I2C Touchpad / Dell / Lenovo)" toolTip="Secondary or alternate I2C Touchpad ACPI device name" id="dev-Itm-008"/>
+                                                                            <menuItem title="TPD2 (I2C Touchpad Bus 2)" toolTip="I2C Touchpad device on bus 2 or alternate OEM configuration" id="dev-Itm-009"/>
+                                                                            <menuItem title="TPD3 (I2C Touchpad Bus 3)" toolTip="I2C Touchpad device on bus 3 or alternate OEM configuration" id="dev-Itm-010"/>
+                                                                            <menuItem title="TPD4 (I2C Touchpad Bus 4)" toolTip="I2C Touchpad device on bus 4 or alternate OEM configuration" id="dev-Itm-011"/>
+                                                                            <menuItem isSeparatorItem="YES" id="dev-Sep-001"/>
+                                                                            <menuItem title="TPL0 (ThinkPad / HP / Huawei / Xiaomi)" toolTip="Used on ThinkPad X1 Tablet, HP, Huawei MateBook and Xiaomi laptops" id="dev-Itm-007"/>
+                                                                            <menuItem title="TPL1 (Touchscreen / Stylus / Secondary HID)" toolTip="Common ACPI name for I2C Touchscreens and digitizers (Dell, Lenovo, ASUS)" id="dev-Itm-012"/>
+                                                                            <menuItem title="TPL2 (Secondary Touchscreen / HID)" toolTip="Secondary I2C Touchscreen or pen digitizer device" id="dev-Itm-013"/>
+                                                                            <menuItem title="TPL3 (I2C HID Device 3)" toolTip="Additional I2C HID panel or touchscreen device" id="dev-Itm-014"/>
+                                                                            <menuItem title="TPL4 (I2C HID Device 4)" toolTip="Additional I2C HID panel or touchscreen device" id="dev-Itm-015"/>
+                                                                            <menuItem isSeparatorItem="YES" id="dev-Sep-002"/>
+                                                                            <menuItem title="TPAD (ASUS / Lenovo / Tongfang / Clevo)" toolTip="Common on ASUS ZenBook/VivoBook, Lenovo and Clevo/Tongfang laptops" id="dev-Itm-002"/>
+                                                                            <menuItem title="TPDE (Dell / HP Precision Touchpad)" toolTip="Used on select Dell Latitude/Precision and HP EliteBook DSDTs" id="dev-Itm-016"/>
+                                                                            <menuItem title="TPNL (Touchscreen / Secondary Panel)" toolTip="Common for I2C Touchscreens or secondary HID panels" id="dev-Itm-003"/>
+                                                                            <menuItem title="ETPD (ELAN Touchpad)" toolTip="Used by ASUS/MSI/Acer DSDTs for ELAN I2C trackpads" id="dev-Itm-004"/>
+                                                                            <menuItem title="TCPD (Touchpad Controller Device)" toolTip="Used on select Lenovo/HP/Acer I2C touchpad configurations" id="dev-Itm-017"/>
+                                                                            <menuItem title="STPD (Synaptics / Secondary Touchpad)" toolTip="Used on select OEM DSDTs for Synaptics I2C trackpads" id="dev-Itm-018"/>
+                                                                            <menuItem title="PTPD (Precision Touchpad Device)" toolTip="Used on select Windows Precision Touchpad DSDTs" id="dev-Itm-019"/>
+                                                                            <menuItem isSeparatorItem="YES" id="dev-Sep-003"/>
+                                                                            <menuItem title="ELAN (ELAN HID Device)" toolTip="Used when the DSDT names the device directly ELAN" id="dev-Itm-005"/>
+                                                                            <menuItem title="SYNA (Synaptics Touchpad)" toolTip="Used when the DSDT names the device directly SYNA" id="dev-Itm-006"/>
+                                                                            <menuItem title="ALPS (Alps Alpine Touchpad)" toolTip="Used on laptops with Alps I2C trackpads (Dell, Toshiba, Fujitsu)" id="dev-Itm-020"/>
+                                                                            <menuItem title="ATML (Atmel maXTouch)" toolTip="Used for Atmel maXTouch touchscreens and trackpads" id="dev-Itm-021"/>
+                                                                            <menuItem title="FTE0 (ASUS FocalTech Touchpad)" toolTip="Used on select ASUS laptops with FocalTech I2C touchpads" id="dev-Itm-022"/>
+                                                                            <menuItem title="SHUB (I2C Sensor Hub)" toolTip="Used on 2-in-1 tablets/convertibles for I2C HID Sensor Hub" id="dev-Itm-023"/>
+                                                                        </items>
+                                                                    </menu>
+                                                                </popUpButtonCell>
+                                                                <connections>
+                                                                    <action selector="SelectPresetDevice:" target="Voe-Tx-rLC" id="dev-Act-001"/>
+                                                                </connections>
+                                                            </popUpButton>
+                                                            <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="dev-Hlp-Lbl">
+                                                                <rect key="frame" x="18" y="65" width="566" height="185"/>
+                                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
+                                                                <textFieldCell key="cell" sendsActionOnEndEditing="YES" borderStyle="bezel" drawsBackground="YES" id="dev-Hlp-Cel">
+                                                                    <font key="font" metaFont="smallSystem"/>
+                                                                    <string key="title">How to find the exact 4-character Device Name:
+
+1. Open IORegistryExplorer and select "IOACPIPlane" from the top-left menu.
+2. Locate the I2C controllers (e.g. I2C0@150000, I2C1@150001) and read the child device name:
+     I2C0@150000  →  TPAD@1   (enter: TPAD)
+     I2C1@150001  →  TPNL@1   (enter: TPNL)
+
+IMPORTANT: WRITE IN UPPERCASE AND MATCH THE EXACT DEVICE CHARACTERS AS SHOWN IN IOREG (e.g. TPD0 ≠ tpd0).</string>
+                                                                    <color key="textColor" name="secondaryLabelColor" catalog="System" colorSpace="catalog"/>
+                                                                    <color key="backgroundColor" name="controlBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                                </textFieldCell>
+                                                            </textField>
+                                                            <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="YBE-Z7-fHr">
+                                                                <rect key="frame" x="520" y="13" width="69" height="32"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="push" title="Next" bezelStyle="rounded" alignment="center" enabled="NO" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="iLL-Mu-9X1">
+                                                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="Next2:" target="Voe-Tx-rLC" id="HSo-lr-4ed"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="FL7-6g-UBW">
+                                                                <rect key="frame" x="441" y="14" width="70" height="32"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="bevel" title="Back" bezelStyle="rounded" alignment="center" enabled="NO" transparent="YES" imageScaling="proportionallyDown" inset="2" id="ykk-Jd-XTI">
+                                                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="Back2:" target="Voe-Tx-rLC" id="Vy5-pj-dXY"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                    </view>
+                                                </tabViewItem>
+                                                <tabViewItem label="Item 3" identifier="" id="rc1-dI-cPS" userLabel="3">
+                                                    <view key="view" id="3Dw-vN-00k">
+                                                        <rect key="frame" x="0.0" y="0.0" width="602" height="360"/>
+                                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                        <subviews>
+                                                            <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="BJe-Oe-jJX">
+                                                                <rect key="frame" x="18" y="320" width="207" height="19"/>
+                                                                <autoresizingMask key="autoresizingMask"/>
+                                                                <textFieldCell key="cell" lineBreakMode="clipping" title="Select your CPU architecture:" id="Csj-k8-FtT">
+                                                                    <font key="font" metaFont="system" size="15"/>
+                                                                    <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                                </textFieldCell>
+                                                            </textField>
+                                                            <button tag="3" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="NZb-Qo-a0j">
+                                                                <rect key="frame" x="18" y="280" width="133" height="18"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="radio" title="Haswell/Broadwell" bezelStyle="regularSquare" imagePosition="left" alignment="left" tag="3" inset="2" id="7EY-Re-9wW">
+                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="SelectCPU:" target="Voe-Tx-rLC" id="axX-1W-XpR"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="6tl-36-Tcd" userLabel="Sunrise Point: 6th/7th Gen SKL, KBL &amp; 8th Gen KBL-R">
+                                                                <rect key="frame" x="18" y="250" width="228" height="18"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="radio" title="Sunrise Point: 6th/7th Gen SKL, KBL &amp; 8th Gen KBL-R" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="RDf-U8-Mrd">
+                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="SelectCPU:" target="Voe-Tx-rLC" id="7Ye-p4-g4s"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button tag="1" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="wxs-w2-FpE">
+                                                                <rect key="frame" x="18" y="220" width="460" height="18"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="radio" title="PCH-H / S (8th–14th Gen H, HX, S, K series)" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="Oww-2F-PAh">
+                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="SelectCPU:" target="Voe-Tx-rLC" id="nk9-KZ-DxB"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button tag="2" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="vJF-6p-nym">
+                                                                <rect key="frame" x="18" y="190" width="460" height="18"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="radio" title="PCH-LP / U / P (8th–14th Gen U, P, G, Y series)" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="Pjh-4X-YRV">
+                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="SelectCPU:" target="Voe-Tx-rLC" id="7ql-JN-3OW"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="HnQ-cX-7gd">
+                                                                <rect key="frame" x="520" y="13" width="69" height="32"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="push" title="Next" bezelStyle="rounded" alignment="center" enabled="NO" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="zO3-Jt-7ZL">
+                                                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="Next3:" target="Voe-Tx-rLC" id="xiW-WU-mUJ"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="FkV-CT-vcc">
+                                                                <rect key="frame" x="437" y="14" width="70" height="32"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="bevel" title="Back" bezelStyle="rounded" alignment="center" enabled="NO" transparent="YES" imageScaling="proportionallyDown" inset="2" id="DQu-nz-QzX">
+                                                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="Back3:" target="Voe-Tx-rLC" id="fdy-5E-FVl"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                    </view>
+                                                </tabViewItem>
+                                                <tabViewItem label="3" identifier="" id="pDx-2o-UMt" userLabel="4">
+                                                    <view key="view" id="SFQ-Po-2Bd">
+                                                        <rect key="frame" x="0.0" y="0.0" width="602" height="360"/>
+                                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                        <subviews>
+                                                            <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Y1R-w6-p1k">
+                                                                <rect key="frame" x="18" y="328" width="255" height="19"/>
+                                                                <autoresizingMask key="autoresizingMask"/>
+                                                                <textFieldCell key="cell" lineBreakMode="clipping" title="Choose the mode you'd like to patch" id="FV6-0S-izn">
+                                                                    <font key="font" metaFont="system" size="15"/>
+                                                                    <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                                </textFieldCell>
+                                                            </textField>
+                                                            <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="M4t-RJ-Z2P">
+                                                                <rect key="frame" x="18" y="290" width="196" height="18"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="radio" title="Interrupt (APIC or GPIO)" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="IW8-mf-mSA">
+                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="SelectMode:" target="Voe-Tx-rLC" id="a37-Yz-hHe"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button tag="1" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="5GY-xP-fxq">
+                                                                <rect key="frame" x="18" y="260" width="63" height="18"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="radio" title="Polling" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="OWU-Ft-u7E">
+                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="SelectMode:" target="Voe-Tx-rLC" id="ZTk-6o-BZq"/>
+                                                                </connections>
+                                                            </button>
+                                                            <scrollView fixedFrame="YES" borderType="line" autohidesScrollers="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" hasHorizontalScroller="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YHf-gt-DM3">
+                                                                <rect key="frame" x="20" y="49" width="562" height="190"/>
+                                                                <autoresizingMask key="autoresizingMask"/>
+                                                                <clipView key="contentView" drawsBackground="NO" copiesOnScroll="NO" id="eKD-Yu-s0V">
+                                                                    <rect key="frame" x="1" y="1" width="560" height="188"/>
+                                                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                                    <subviews>
+                                                                        <textView editable="NO" importsGraphics="NO" richText="NO" verticallyResizable="YES" spellingCorrection="YES" smartInsertDelete="YES" id="MRg-3M-lAe">
+                                                                            <rect key="frame" x="0.0" y="0.0" width="560" height="188"/>
+                                                                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                                            <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                                            <size key="minSize" width="560" height="188"/>
+                                                                            <size key="maxSize" width="567" height="10000000"/>
+                                                                            <color key="insertionPointColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                                        </textView>
+                                                                    </subviews>
+                                                                </clipView>
+                                                                <scroller key="horizontalScroller" hidden="YES" wantsLayer="YES" verticalHuggingPriority="750" horizontal="YES" id="f9P-gE-4wr">
+                                                                    <rect key="frame" x="-100" y="-100" width="225" height="15"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                </scroller>
+                                                                <scroller key="verticalScroller" hidden="YES" wantsLayer="YES" verticalHuggingPriority="750" horizontal="NO" id="0Tq-tY-8K8">
+                                                                    <rect key="frame" x="424" y="1" width="15" height="188"/>
+                                                                    <autoresizingMask key="autoresizingMask"/>
+                                                                </scroller>
+                                                            </scrollView>
+                                                            <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Cez-Eg-fUF" userLabel="Next4">
+                                                                <rect key="frame" x="493" y="14" width="96" height="32"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="push" title="Generate" bezelStyle="rounded" alignment="center" enabled="NO" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="w98-1P-6b3">
+                                                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="Next4:" target="Voe-Tx-rLC" id="ySY-1k-a7b"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="5vc-19-dF6">
+                                                                <rect key="frame" x="414" y="21" width="58" height="21"/>
+                                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                <buttonCell key="cell" type="bevel" title="Back" bezelStyle="rounded" alignment="center" enabled="NO" transparent="YES" imageScaling="proportionallyDown" inset="2" id="MQd-KJ-3tw">
+                                                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                                    <font key="font" metaFont="system"/>
+                                                                </buttonCell>
+                                                                <connections>
+                                                                    <action selector="Back4:" target="Voe-Tx-rLC" id="b0Y-uh-Rj8"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                    </view>
+                                                </tabViewItem>
+                                            </tabViewItems>
+                                        </tabView>
+                                    </subviews>
+                                </view>
+                            </tabViewItem>
+                            <tabViewItem label="Item 2" identifier="" id="h9o-BY-Bje" userLabel="Disassembler">
+                                <view key="view" id="npN-bL-nRk">
+                                    <rect key="frame" x="0.0" y="0.0" width="696" height="360"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                    <subviews>
+                                        <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Yu1-0u-Jz7">
+                                            <rect key="frame" x="14" y="312" width="176" height="32"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="push" title="Select ACPI table path" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="xHM-jo-bPF">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="system"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="SelectAMLPath:" target="Voe-Tx-rLC" id="MUV-Xz-KEU"/>
+                                            </connections>
+                                        </button>
+                                        <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="LZn-sL-AWv">
+                                            <rect key="frame" x="20" y="292" width="563" height="21"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <textFieldCell key="cell" lineBreakMode="clipping" borderStyle="border" drawsBackground="YES" id="uiC-d5-gmW">
+                                                <font key="font" metaFont="system"/>
+                                                <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                            </textFieldCell>
+                                        </textField>
+                                        <scrollView fixedFrame="YES" borderType="line" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" hasHorizontalScroller="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PYw-aA-xTx">
+                                            <rect key="frame" x="20" y="55" width="563" height="229"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <clipView key="contentView" drawsBackground="NO" copiesOnScroll="NO" id="rDD-eP-mmo">
+                                                <rect key="frame" x="1" y="1" width="561" height="227"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <textView editable="NO" importsGraphics="NO" richText="NO" verticallyResizable="YES" spellingCorrection="YES" smartInsertDelete="YES" id="aZX-d5-EDk">
+                                                        <rect key="frame" x="0.0" y="0.0" width="561" height="227"/>
+                                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                        <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        <size key="minSize" width="561" height="227"/>
+                                                        <size key="maxSize" width="567" height="10000000"/>
+                                                        <color key="insertionPointColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                    </textView>
+                                                </subviews>
+                                            </clipView>
+                                            <scroller key="horizontalScroller" hidden="YES" wantsLayer="YES" verticalHuggingPriority="750" horizontal="YES" id="4ge-cE-Jsh">
+                                                <rect key="frame" x="-100" y="-100" width="225" height="15"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                            <scroller key="verticalScroller" wantsLayer="YES" verticalHuggingPriority="750" horizontal="NO" id="h8C-7h-5oh">
+                                                <rect key="frame" x="546" y="1" width="16" height="227"/>
+                                                <autoresizingMask key="autoresizingMask"/>
+                                            </scroller>
+                                        </scrollView>
+                                        <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Pt5-yv-gr8">
+                                            <rect key="frame" x="473" y="13" width="117" height="32"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="push" title="Disassemble" bezelStyle="rounded" alignment="center" enabled="NO" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="Dwi-ee-FXN">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="system"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="Disassemble:" target="Voe-Tx-rLC" id="tTZ-xC-UsD"/>
+                                            </connections>
+                                        </button>
+                                    </subviews>
+                                </view>
+                            </tabViewItem>
+                            <tabViewItem label="Item 3" identifier="" id="X5W-ld-mUw" userLabel="Diagnosis">
+                                <view key="view" id="UJJ-Co-0kh">
+                                    <rect key="frame" x="0.0" y="0.0" width="696" height="360"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                    <subviews>
+                                        <box fixedFrame="YES" title="Problem diagnosis" translatesAutoresizingMaskIntoConstraints="NO" id="Hs9-pG-9F7">
+                                            <rect key="frame" x="17" y="55" width="676" height="285"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                            <view key="contentView" id="PkD-5b-c9i">
+                                                <rect key="frame" x="4" y="5" width="561" height="263"/>
+                                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                <subviews>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Ya7-ne-IBO">
+                                                        <rect key="frame" x="18" y="227" width="378" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="CPU Generation Support" id="JFk-4y-K6F">
+                                                            <font key="font" usesAppearanceFont="YES"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8Xz-jI-TOe">
+                                                        <rect key="frame" x="18" y="202" width="378" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="AppleIntelLpssI2C Blocked" id="0F5-sl-7AZ">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="76k-P7-af3">
+                                                        <rect key="frame" x="18" y="177" width="378" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="AppleIntelLpssI2CController Blocked" id="o4a-av-QqS">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="f6X-pY-VVH">
+                                                        <rect key="frame" x="18" y="152" width="378" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="VoodooI2C Status" id="Vnk-Nc-3WN">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Gb4-vf-d2D">
+                                                        <rect key="frame" x="18" y="127" width="378" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="MT2 Engine" id="odc-ki-ZIC">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <progressIndicator wantsLayer="YES" horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" maxValue="100" displayedWhenStopped="NO" bezeled="NO" indeterminate="YES" controlSize="small" style="spinning" translatesAutoresizingMaskIntoConstraints="NO" id="0uq-GA-iK0">
+                                                        <rect key="frame" x="523" y="226" width="16" height="16"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                    </progressIndicator>
+                                                    <progressIndicator wantsLayer="YES" horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" maxValue="100" displayedWhenStopped="NO" bezeled="NO" indeterminate="YES" controlSize="small" style="spinning" translatesAutoresizingMaskIntoConstraints="NO" id="F68-zW-qt0">
+                                                        <rect key="frame" x="523" y="201" width="16" height="16"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                    </progressIndicator>
+                                                    <progressIndicator wantsLayer="YES" horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" maxValue="100" displayedWhenStopped="NO" bezeled="NO" indeterminate="YES" controlSize="small" style="spinning" translatesAutoresizingMaskIntoConstraints="NO" id="pAr-za-x0S">
+                                                        <rect key="frame" x="523" y="176" width="16" height="16"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                    </progressIndicator>
+                                                    <progressIndicator wantsLayer="YES" horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" maxValue="100" displayedWhenStopped="NO" bezeled="NO" indeterminate="YES" controlSize="small" style="spinning" translatesAutoresizingMaskIntoConstraints="NO" id="NGC-5x-9JY">
+                                                        <rect key="frame" x="523" y="151" width="16" height="16"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                    </progressIndicator>
+                                                    <progressIndicator wantsLayer="YES" horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" maxValue="100" displayedWhenStopped="NO" bezeled="NO" indeterminate="YES" controlSize="small" style="spinning" translatesAutoresizingMaskIntoConstraints="NO" id="1m8-CX-r93">
+                                                        <rect key="frame" x="523" y="126" width="16" height="16"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                    </progressIndicator>
+                                                    <imageView hidden="YES" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="xTO-ov-9Q5">
+                                                        <rect key="frame" x="522" y="225" width="17" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                        <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="NSStatusAvailable" id="bJA-MJ-jVB"/>
+                                                    </imageView>
+                                                    <imageView hidden="YES" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="sg9-gv-ZJM">
+                                                        <rect key="frame" x="522" y="200" width="17" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                        <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="NSStatusAvailable" id="0Ge-2j-Baz"/>
+                                                    </imageView>
+                                                    <imageView hidden="YES" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="DEW-9e-mH8">
+                                                        <rect key="frame" x="522" y="175" width="17" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                        <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="NSStatusAvailable" id="Bjg-ir-eic"/>
+                                                    </imageView>
+                                                    <imageView hidden="YES" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="pJJ-xr-NPr">
+                                                        <rect key="frame" x="522" y="151" width="17" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                        <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="NSStatusAvailable" id="YwW-BU-0uW"/>
+                                                    </imageView>
+                                                    <imageView hidden="YES" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="qyW-ws-Yjt">
+                                                        <rect key="frame" x="522" y="126" width="17" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                        <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="NSStatusAvailable" id="Ccx-XM-tjz"/>
+                                                    </imageView>
+                                                    <imageView hidden="YES" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="qgT-Xa-LoD">
+                                                        <rect key="frame" x="522" y="100" width="17" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                        <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="NSStatusAvailable" id="eia-Hw-Y0T"/>
+                                                    </imageView>
+                                                    <progressIndicator wantsLayer="YES" horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" maxValue="100" displayedWhenStopped="NO" bezeled="NO" indeterminate="YES" controlSize="small" style="spinning" translatesAutoresizingMaskIntoConstraints="NO" id="hfa-xU-8ua">
+                                                        <rect key="frame" x="523" y="101" width="16" height="16"/>
+                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                    </progressIndicator>
+                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="AuG-QX-0rc">
+                                                        <rect key="frame" x="18" y="102" width="378" height="17"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <textFieldCell key="cell" lineBreakMode="clipping" title="Log Analysis" id="x8m-Qt-XFJ">
+                                                            <font key="font" metaFont="system"/>
+                                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                        </textFieldCell>
+                                                    </textField>
+                                                    <scrollView hidden="YES" fixedFrame="YES" borderType="none" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" hasHorizontalScroller="NO" translatesAutoresizingMaskIntoConstraints="NO" id="l9S-13-MO3">
+                                                        <rect key="frame" x="20" y="20" width="519" height="74"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <clipView key="contentView" drawsBackground="NO" copiesOnScroll="NO" id="PHQ-CO-PDe">
+                                                            <rect key="frame" x="0.0" y="0.0" width="519" height="74"/>
+                                                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                            <subviews>
+                                                                <textView editable="NO" importsGraphics="NO" richText="NO" verticallyResizable="YES" spellingCorrection="YES" smartInsertDelete="YES" id="gTR-Mi-rhh">
+                                                                    <rect key="frame" x="0.0" y="0.0" width="519" height="74"/>
+                                                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                                                    <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                                    <size key="minSize" width="519" height="74"/>
+                                                                    <size key="maxSize" width="519" height="10000000"/>
+                                                                    <color key="insertionPointColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                                </textView>
+                                                            </subviews>
+                                                        </clipView>
+                                                        <scroller key="horizontalScroller" hidden="YES" wantsLayer="YES" verticalHuggingPriority="750" horizontal="YES" id="Xlc-5S-D0n">
+                                                            <rect key="frame" x="-100" y="-100" width="225" height="15"/>
+                                                            <autoresizingMask key="autoresizingMask"/>
+                                                        </scroller>
+                                                        <scroller key="verticalScroller" wantsLayer="YES" verticalHuggingPriority="750" horizontal="NO" id="Q8f-Tp-u7l">
+                                                            <rect key="frame" x="503" y="0.0" width="16" height="74"/>
+                                                            <autoresizingMask key="autoresizingMask"/>
+                                                        </scroller>
+                                                    </scrollView>
+                                                </subviews>
+                                            </view>
+                                            <font key="titleFont" metaFont="system"/>
+                                        </box>
+                                        <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Lwe-6m-B2g">
+                                            <rect key="frame" x="490" y="13" width="100" height="32"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="push" title="Diagnosis" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="b1k-od-bti">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="system"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="Diagnosis:" target="Voe-Tx-rLC" id="fI2-fu-bJh"/>
+                                            </connections>
+                                        </button>
+                                    </subviews>
+                                </view>
+                            </tabViewItem>
+                            <tabViewItem label="About" identifier="" id="QIj-Cq-EPG">
+                                <view key="view" id="eNn-N3-3BX">
+                                    <rect key="frame" x="0.0" y="0.0" width="696" height="360"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                    <subviews>
+                                        <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="SOV-fj-zZN">
+                                            <rect key="frame" x="170" y="294" width="136" height="48"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <textFieldCell key="cell" lineBreakMode="clipping" title="GenI2C" id="9ae-UK-LiQ">
+                                                <font key="font" metaFont="system" size="40"/>
+                                                <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                            </textFieldCell>
+                                        </textField>
+                                        <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="E3N-e7-Y56">
+                                            <rect key="frame" x="310" y="294" width="136" height="35"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <textFieldCell key="cell" lineBreakMode="clipping" alignment="center" id="4hQ-kM-pu2">
+                                                <font key="font" metaFont="system"/>
+                                                <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                            </textFieldCell>
+                                        </textField>
+                                        <imageView horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="uZG-dV-Kco">
+                                            <rect key="frame" x="162" y="86" width="282" height="214"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                            <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="icon" id="sgZ-bk-mg7"/>
+                                        </imageView>
+                                        <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="iZD-9T-8f4">
+                                            <rect key="frame" x="184" y="63" width="238" height="17"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <textFieldCell key="cell" lineBreakMode="clipping" alignment="center" title="Copyright © 2019 梁怀宇  |  © 2026 Baio1977" id="7My-v9-yrG">
+                                                <font key="font" metaFont="smallSystem"/>
+                                                <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                                <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                            </textFieldCell>
+                                        </textField>
+                                        <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="nvL-wg-zBL">
+                                            <rect key="frame" x="64" y="11" width="147" height="32"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="push" title="Visit us on Github" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="2tp-mP-aX6">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="system"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="Github:" target="Voe-Tx-rLC" id="dta-gW-gRg"/>
+                                            </connections>
+                                        </button>
+                                        <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="T1j-sS-T6p">
+                                            <rect key="frame" x="203" y="11" width="134" height="32"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="push" title="VoodooI2C Site" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="IAY-zZ-Lpp">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="system"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="VoodooI2C:" target="Voe-Tx-rLC" id="bl8-ph-ZJp"/>
+                                            </connections>
+                                        </button>
+                                        <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1tC-hF-5x9">
+                                            <rect key="frame" x="329" y="11" width="76" height="32"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="push" title="OCAT" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="IMW-Eq-fzj">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="system"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="OCAT:" target="Voe-Tx-rLC" id="tJy-tg-dhk"/>
+                                            </connections>
+                                        </button>
+                                        <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="i6o-B3-BCV" userLabel="OCLittleTraslated">
+                                            <rect key="frame" x="399" y="11" width="139" height="32"/>
+                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="push" title="OCLittleTraslated" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="sjt-xX-br0" userLabel="OCLittleTraslated">
+                                                <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                                <font key="font" metaFont="system"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="OCLittleTraslated:" target="Voe-Tx-rLC" id="QnD-rE-Ieb"/>
+                                            </connections>
+                                        </button>
+                                    </subviews>
+                                </view>
+                            </tabViewItem>
+                        </tabViewItems>
+                    </tabView>
+                </subviews>
+            </view>
+            <toolbar key="toolbar" implicitIdentifier="7BC4CA25-08EE-4821-8630-E473AFEEA352" autosavesConfiguration="NO" displayMode="iconAndLabel" sizeMode="regular" id="I99-1L-3aP">
+                <allowedToolbarItems>
+                    <toolbarItem implicitItemIdentifier="2CB7577B-2B5D-4268-B4D4-AA262CE2FDDD" label="Information" paletteLabel="Information" tag="-1" image="NSComputer" selectable="YES" id="W46-dW-pAS">
+                        <size key="minSize" width="32" height="32"/>
+                        <size key="maxSize" width="32" height="32"/>
+                        <connections>
+                            <action selector="InformationClick:" target="Voe-Tx-rLC" id="z8H-4O-WHV"/>
+                        </connections>
+                    </toolbarItem>
+                    <toolbarItem implicitItemIdentifier="E4AB3BD4-48FC-453F-BFD8-D62761A4A6C7" label="GenSSDT" paletteLabel="GenSSDT" tag="-1" image="NSTouchBarFolderCopyToTemplate" selectable="YES" id="pKb-FY-KgG">
+                        <size key="minSize" width="26" height="30"/>
+                        <size key="maxSize" width="26" height="30"/>
+                        <connections>
+                            <action selector="GenSSDTClick:" target="Voe-Tx-rLC" id="j4b-as-sl2"/>
+                        </connections>
+                    </toolbarItem>
+                    <toolbarItem implicitItemIdentifier="D4EEABC0-A2AE-467B-B09C-E3814C2FA903" label="Disassembler" paletteLabel="Disassembler" tag="-1" image="NSMultipleDocuments" selectable="YES" id="N1r-h3-WYy">
+                        <size key="minSize" width="32" height="32"/>
+                        <size key="maxSize" width="32" height="32"/>
+                        <connections>
+                            <action selector="DisassemblerClick:" target="Voe-Tx-rLC" id="54h-zv-36K"/>
+                        </connections>
+                    </toolbarItem>
+                    <toolbarItem implicitItemIdentifier="NSToolbarSpaceItem" id="lvj-w0-5gk"/>
+                    <toolbarItem implicitItemIdentifier="DD4E9017-1230-4E79-B766-60C4F208148F" label="Diagnosis" paletteLabel="Diagnosis" tag="-1" image="NSAdvanced" selectable="YES" id="P7V-Ww-1rB">
+                        <size key="minSize" width="22" height="22"/>
+                        <size key="maxSize" width="22" height="22"/>
+                        <connections>
+                            <action selector="DiagnosisClick:" target="Voe-Tx-rLC" id="TJD-2F-JcR"/>
+                        </connections>
+                    </toolbarItem>
+                    <toolbarItem implicitItemIdentifier="9A1B2C3D-4E5F-6789-ABCD-EF0123456789" label="Debug" paletteLabel="Debug" tag="-1" image="NSBonjour" selectable="YES" id="Dbg-Tb-Itm">
+                        <size key="minSize" width="22" height="22"/>
+                        <size key="maxSize" width="22" height="22"/>
+                        <connections>
+                            <action selector="DebugTabClick:" target="Voe-Tx-rLC" id="Dbg-Act-001"/>
+                        </connections>
+                    </toolbarItem>
+                    <toolbarItem implicitItemIdentifier="67E981F2-4AE0-4EEF-919C-C445E7DBBFB5" label="About" paletteLabel="About" tag="-1" image="NSInfo" selectable="YES" id="NdC-zt-OfG">
+                        <size key="minSize" width="22" height="22"/>
+                        <size key="maxSize" width="22" height="22"/>
+                        <connections>
+                            <action selector="AboutClick:" target="Voe-Tx-rLC" id="ZQy-dr-9Mz"/>
+                        </connections>
+                    </toolbarItem>
+                </allowedToolbarItems>
+                <defaultToolbarItems>
+                    <toolbarItem reference="W46-dW-pAS"/>
+                    <toolbarItem reference="pKb-FY-KgG"/>
+                    <toolbarItem reference="N1r-h3-WYy"/>
+                    <toolbarItem reference="P7V-Ww-1rB"/>
+                    <toolbarItem reference="Dbg-Tb-Itm"/>
+                    <toolbarItem reference="NdC-zt-OfG"/>
+                </defaultToolbarItems>
+            </toolbar>
+            <point key="canvasLocation" x="1201.5" y="327"/>
+        </window>
+        <customView id="6pp-Al-9XI">
+            <rect key="frame" x="0.0" y="0.0" width="270" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+            <subviews>
+                <textField focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="iYC-de-U4q">
+                    <rect key="frame" x="0.0" y="22" width="50" height="22"/>
+                    <autoresizingMask key="autoresizingMask"/>
+                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" borderStyle="bezel" title="0x" drawsBackground="YES" id="w7H-QX-65W">
+                        <font key="font" usesAppearanceFont="YES"/>
+                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                    </textFieldCell>
+                    <connections>
+                        <action selector="InputAPICPin:" target="Voe-Tx-rLC" id="7C6-2P-AkE"/>
+                        <outlet property="delegate" destination="Voe-Tx-rLC" id="oyn-M1-tff"/>
+                    </connections>
+                </textField>
+                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="K6P-36-7Hx">
+                    <rect key="frame" x="-2" y="0.0" width="274" height="17"/>
+                    <autoresizingMask key="autoresizingMask"/>
+                    <textFieldCell key="cell" lineBreakMode="clipping" id="ZCM-lG-o1a">
+                        <font key="font" metaFont="system"/>
+                        <color key="textColor" name="systemRedColor" catalog="System" colorSpace="catalog"/>
+                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                    </textFieldCell>
+                </textField>
+            </subviews>
+            <point key="canvasLocation" x="412" y="379"/>
+        </customView>
+        <window title="Verbose" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="" animationBehavior="default" id="DXU-yX-phH">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES"/>
+            <rect key="contentRect" x="1076" y="506" width="480" height="270"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1055"/>
+            <value key="minSize" type="size" width="480" height="270"/>
+            <view key="contentView" id="hJs-94-vct">
+                <rect key="frame" x="0.0" y="0.0" width="480" height="270"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <scrollView fixedFrame="YES" borderType="none" autohidesScrollers="YES" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" hasHorizontalScroller="NO" findBarPosition="belowContent" translatesAutoresizingMaskIntoConstraints="NO" id="Q48-U4-pJn">
+                        <rect key="frame" x="20" y="20" width="440" height="250"/>
+                        <autoresizingMask key="autoresizingMask" heightSizable="YES"/>
+                        <clipView key="contentView" drawsBackground="NO" copiesOnScroll="NO" id="R5C-z3-a9M">
+                            <rect key="frame" x="0.0" y="0.0" width="440" height="250"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                            <subviews>
+                                <textView editable="NO" importsGraphics="NO" richText="NO" verticallyResizable="YES" spellingCorrection="YES" smartInsertDelete="YES" id="axz-RV-WcV">
+                                    <rect key="frame" x="0.0" y="0.0" width="440" height="250"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                    <color key="textColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    <size key="minSize" width="440" height="250"/>
+                                    <size key="maxSize" width="440" height="10000000"/>
+                                    <attributedString key="textStorage">
+                                        <fragment content=" ">
+                                            <attributes>
+                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                <font key="NSFont" size="12" name="SFMono-Regular"/>
+                                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                    <color key="insertionPointColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                    <allowedInputSourceLocales>
+                                        <string>eu</string>
+                                        <string>hr_BA</string>
+                                        <string>en_CM</string>
+                                        <string>en_BI</string>
+                                        <string>rw_RW</string>
+                                        <string>ast</string>
+                                        <string>en_SZ</string>
+                                        <string>he_IL</string>
+                                        <string>ar</string>
+                                        <string>uz_Arab</string>
+                                        <string>en_PN</string>
+                                        <string>as</string>
+                                        <string>en_NF</string>
+                                        <string>ks_IN</string>
+                                        <string>es_KY</string>
+                                        <string>rwk_TZ</string>
+                                        <string>zh_Hant_TW</string>
+                                        <string>en_CN</string>
+                                        <string>gsw_LI</string>
+                                        <string>ta_IN</string>
+                                        <string>th_TH</string>
+                                        <string>es_EA</string>
+                                        <string>fr_GF</string>
+                                        <string>ar_001</string>
+                                        <string>en_RW</string>
+                                        <string>tr_TR</string>
+                                        <string>de_CH</string>
+                                        <string>ee_TG</string>
+                                        <string>en_NG</string>
+                                        <string>fr_TG</string>
+                                        <string>az</string>
+                                        <string>fr_SC</string>
+                                        <string>es_HN</string>
+                                        <string>en_AG</string>
+                                        <string>ccp_IN</string>
+                                        <string>ru_KZ</string>
+                                        <string>gsw</string>
+                                        <string>dyo</string>
+                                        <string>so_ET</string>
+                                        <string>zh_Hant_MO</string>
+                                        <string>de_BE</string>
+                                        <string>nus_SS</string>
+                                        <string>km_KH</string>
+                                        <string>my_MM</string>
+                                        <string>mgh_MZ</string>
+                                        <string>ee_GH</string>
+                                        <string>es_EC</string>
+                                        <string>kw_GB</string>
+                                        <string>rm_CH</string>
+                                        <string>en_ME</string>
+                                        <string>nyn</string>
+                                        <string>mk_MK</string>
+                                        <string>bs_Cyrl_BA</string>
+                                        <string>ar_MR</string>
+                                        <string>es_GL</string>
+                                        <string>en_BM</string>
+                                        <string>ms_Arab</string>
+                                        <string>en_AI</string>
+                                        <string>gl_ES</string>
+                                        <string>en_PR</string>
+                                        <string>ff_CM</string>
+                                        <string>ne_IN</string>
+                                        <string>or_IN</string>
+                                        <string>khq_ML</string>
+                                        <string>en_MG</string>
+                                        <string>pt_TL</string>
+                                        <string>en_LC</string>
+                                        <string>iu_CA</string>
+                                        <string>ta_SG</string>
+                                        <string>jmc_TZ</string>
+                                        <string>om_ET</string>
+                                        <string>lv_LV</string>
+                                        <string>es_US</string>
+                                        <string>en_PT</string>
+                                        <string>vai_Latn_LR</string>
+                                        <string>en_NL</string>
+                                        <string>to_TO</string>
+                                        <string>cgg_UG</string>
+                                        <string>en_MH</string>
+                                        <string>ta</string>
+                                        <string>zu_ZA</string>
+                                        <string>shi_Latn_MA</string>
+                                        <string>es_FK</string>
+                                        <string>ar_KM</string>
+                                        <string>en_AL</string>
+                                        <string>brx_IN</string>
+                                        <string>te</string>
+                                        <string>chr_US</string>
+                                        <string>yo_BJ</string>
+                                        <string>fr_VU</string>
+                                        <string>pa</string>
+                                        <string>tg</string>
+                                        <string>kea</string>
+                                        <string>ksh_DE</string>
+                                        <string>sw_CD</string>
+                                        <string>te_IN</string>
+                                        <string>fr_RE</string>
+                                        <string>th</string>
+                                        <string>ur_IN</string>
+                                        <string>yo_NG</string>
+                                        <string>ti</string>
+                                        <string>es_HT</string>
+                                        <string>es_GP</string>
+                                        <string>guz_KE</string>
+                                        <string>tk</string>
+                                        <string>kl_GL</string>
+                                        <string>ksf_CM</string>
+                                        <string>mua_CM</string>
+                                        <string>lag_TZ</string>
+                                        <string>lb</string>
+                                        <string>fr_TN</string>
+                                        <string>es_PA</string>
+                                        <string>pl_PL</string>
+                                        <string>to</string>
+                                        <string>hi_IN</string>
+                                        <string>dje_NE</string>
+                                        <string>es_GQ</string>
+                                        <string>en_BR</string>
+                                        <string>kok_IN</string>
+                                        <string>pl</string>
+                                        <string>fr_GN</string>
+                                        <string>bem</string>
+                                        <string>ha</string>
+                                        <string>ckb</string>
+                                        <string>es_CA</string>
+                                        <string>lg</string>
+                                        <string>tr</string>
+                                        <string>en_PW</string>
+                                        <string>tt</string>
+                                        <string>en_NO</string>
+                                        <string>nyn_UG</string>
+                                        <string>sr_Latn_RS</string>
+                                        <string>gsw_FR</string>
+                                        <string>pa_Guru</string>
+                                        <string>he</string>
+                                        <string>qu_BO</string>
+                                        <string>ps_AF</string>
+                                        <string>lu_CD</string>
+                                        <string>mgo_CM</string>
+                                        <string>sn_ZW</string>
+                                        <string>en_BS</string>
+                                        <string>da</string>
+                                        <string>ps</string>
+                                        <string>ln</string>
+                                        <string>pt</string>
+                                        <string>hi</string>
+                                        <string>lo</string>
+                                        <string>ebu</string>
+                                        <string>de</string>
+                                        <string>gu_IN</string>
+                                        <string>wo_SN</string>
+                                        <string>seh</string>
+                                        <string>en_CX</string>
+                                        <string>en_ZM</string>
+                                        <string>fr_HT</string>
+                                        <string>fr_GP</string>
+                                        <string>pt_GQ</string>
+                                        <string>lt</string>
+                                        <string>lu</string>
+                                        <string>es_TT</string>
+                                        <string>ln_CD</string>
+                                        <string>vai_Latn</string>
+                                        <string>el_GR</string>
+                                        <string>lv</string>
+                                        <string>en_KE</string>
+                                        <string>sbp</string>
+                                        <string>hr</string>
+                                        <string>en_CY</string>
+                                        <string>es_GT</string>
+                                        <string>twq_NE</string>
+                                        <string>zh_Hant_HK</string>
+                                        <string>kln_KE</string>
+                                        <string>fr_GQ</string>
+                                        <string>chr</string>
+                                        <string>hu</string>
+                                        <string>es_UY</string>
+                                        <string>fr_CA</string>
+                                        <string>ms_BN</string>
+                                        <string>en_NR</string>
+                                        <string>mer</string>
+                                        <string>shi</string>
+                                        <string>es_PE</string>
+                                        <string>fr_SN</string>
+                                        <string>bez</string>
+                                        <string>sw_TZ</string>
+                                        <string>wae_CH</string>
+                                        <string>kkj</string>
+                                        <string>hy</string>
+                                        <string>dz_BT</string>
+                                        <string>en_CZ</string>
+                                        <string>teo_KE</string>
+                                        <string>teo</string>
+                                        <string>en_AR</string>
+                                        <string>ar_JO</string>
+                                        <string>yue_Hans_CN</string>
+                                        <string>mer_KE</string>
+                                        <string>khq</string>
+                                        <string>ln_CF</string>
+                                        <string>nn_NO</string>
+                                        <string>es_SR</string>
+                                        <string>en_MO</string>
+                                        <string>ar_TD</string>
+                                        <string>dz</string>
+                                        <string>ses</string>
+                                        <string>en_BW</string>
+                                        <string>en_AS</string>
+                                        <string>ar_IL</string>
+                                        <string>es_BB</string>
+                                        <string>bo_CN</string>
+                                        <string>nnh</string>
+                                        <string>teo_UG</string>
+                                        <string>hy_AM</string>
+                                        <string>ln_CG</string>
+                                        <string>sr_Latn_BA</string>
+                                        <string>en_MP</string>
+                                        <string>ksb_TZ</string>
+                                        <string>ar_SA</string>
+                                        <string>smn_FI</string>
+                                        <string>ar_LY</string>
+                                        <string>en_AT</string>
+                                        <string>so_KE</string>
+                                        <string>fr_CD</string>
+                                        <string>af_NA</string>
+                                        <string>en_NU</string>
+                                        <string>es_PH</string>
+                                        <string>en_KI</string>
+                                        <string>en_JE</string>
+                                        <string>lkt</string>
+                                        <string>en_AU</string>
+                                        <string>fa_IR</string>
+                                        <string>pt_FR</string>
+                                        <string>uz_Latn_UZ</string>
+                                        <string>zh_Hans_CN</string>
+                                        <string>ewo_CM</string>
+                                        <string>fr_PF</string>
+                                        <string>ca_IT</string>
+                                        <string>es_GY</string>
+                                        <string>en_BZ</string>
+                                        <string>ar_KW</string>
+                                        <string>pt_GW</string>
+                                        <string>fr_FR</string>
+                                        <string>am_ET</string>
+                                        <string>en_VC</string>
+                                        <string>es_DM</string>
+                                        <string>fr_DJ</string>
+                                        <string>fr_CF</string>
+                                        <string>es_SV</string>
+                                        <string>en_MS</string>
+                                        <string>pt_ST</string>
+                                        <string>ar_SD</string>
+                                        <string>luy_KE</string>
+                                        <string>gd_GB</string>
+                                        <string>de_LI</string>
+                                        <string>it_VA</string>
+                                        <string>fr_CG</string>
+                                        <string>pt_CH</string>
+                                        <string>ckb_IQ</string>
+                                        <string>zh_Hans_SG</string>
+                                        <string>en_MT</string>
+                                        <string>ha_NE</string>
+                                        <string>en_ID</string>
+                                        <string>ewo</string>
+                                        <string>af_ZA</string>
+                                        <string>os_GE</string>
+                                        <string>om_KE</string>
+                                        <string>nl_SR</string>
+                                        <string>es_ES</string>
+                                        <string>es_DO</string>
+                                        <string>ar_IQ</string>
+                                        <string>fr_CH</string>
+                                        <string>nnh_CM</string>
+                                        <string>es_SX</string>
+                                        <string>es_419</string>
+                                        <string>en_MU</string>
+                                        <string>en_US_POSIX</string>
+                                        <string>yav_CM</string>
+                                        <string>luo_KE</string>
+                                        <string>dua_CM</string>
+                                        <string>et_EE</string>
+                                        <string>en_IE</string>
+                                        <string>ak_GH</string>
+                                        <string>rwk</string>
+                                        <string>es_CL</string>
+                                        <string>kea_CV</string>
+                                        <string>fr_CI</string>
+                                        <string>ckb_IR</string>
+                                        <string>fr_BE</string>
+                                        <string>se</string>
+                                        <string>en_NZ</string>
+                                        <string>en_MV</string>
+                                        <string>en_LR</string>
+                                        <string>es_PM</string>
+                                        <string>en_KN</string>
+                                        <string>nb_SJ</string>
+                                        <string>ha_NG</string>
+                                        <string>sg</string>
+                                        <string>sr_Cyrl_RS</string>
+                                        <string>ru_RU</string>
+                                        <string>en_ZW</string>
+                                        <string>sv_AX</string>
+                                        <string>ga_IE</string>
+                                        <string>si</string>
+                                        <string>wo</string>
+                                        <string>en_VG</string>
+                                        <string>ff_MR</string>
+                                        <string>ky_KG</string>
+                                        <string>agq_CM</string>
+                                        <string>mzn</string>
+                                        <string>fr_BF</string>
+                                        <string>naq_NA</string>
+                                        <string>mr_IN</string>
+                                        <string>en_MW</string>
+                                        <string>de_AT</string>
+                                        <string>az_Latn</string>
+                                        <string>en_LS</string>
+                                        <string>ka</string>
+                                        <string>sk</string>
+                                        <string>sl</string>
+                                        <string>sn</string>
+                                        <string>sr_Latn_ME</string>
+                                        <string>fr_NC</string>
+                                        <string>so</string>
+                                        <string>is_IS</string>
+                                        <string>twq</string>
+                                        <string>ig_NG</string>
+                                        <string>sq</string>
+                                        <string>fo_FO</string>
+                                        <string>sr</string>
+                                        <string>tzm</string>
+                                        <string>ga</string>
+                                        <string>om</string>
+                                        <string>en_LT</string>
+                                        <string>bas_CM</string>
+                                        <string>se_NO</string>
+                                        <string>ki</string>
+                                        <string>nl_BE</string>
+                                        <string>ar_QA</string>
+                                        <string>gd</string>
+                                        <string>sv</string>
+                                        <string>kk</string>
+                                        <string>rn_BI</string>
+                                        <string>es_CO</string>
+                                        <string>az_Latn_AZ</string>
+                                        <string>kl</string>
+                                        <string>or</string>
+                                        <string>es_AG</string>
+                                        <string>ca</string>
+                                        <string>en_VI</string>
+                                        <string>km</string>
+                                        <string>os</string>
+                                        <string>sw</string>
+                                        <string>en_MY</string>
+                                        <string>kn</string>
+                                        <string>en_LU</string>
+                                        <string>fr_SY</string>
+                                        <string>ar_TN</string>
+                                        <string>en_JM</string>
+                                        <string>fr_PM</string>
+                                        <string>ko</string>
+                                        <string>fr_NE</string>
+                                        <string>ce</string>
+                                        <string>fr_MA</string>
+                                        <string>gl</string>
+                                        <string>ru_MD</string>
+                                        <string>es_BL</string>
+                                        <string>saq_KE</string>
+                                        <string>ks</string>
+                                        <string>fr_CM</string>
+                                        <string>lb_LU</string>
+                                        <string>gv_IM</string>
+                                        <string>fr_BI</string>
+                                        <string>en_LV</string>
+                                        <string>en_KR</string>
+                                        <string>es_NI</string>
+                                        <string>en_GB</string>
+                                        <string>kw</string>
+                                        <string>nl_SX</string>
+                                        <string>dav_KE</string>
+                                        <string>tr_CY</string>
+                                        <string>ky</string>
+                                        <string>en_UG</string>
+                                        <string>es_BM</string>
+                                        <string>en_TC</string>
+                                        <string>es_AI</string>
+                                        <string>ar_EG</string>
+                                        <string>fr_BJ</string>
+                                        <string>gu</string>
+                                        <string>es_PR</string>
+                                        <string>fr_RW</string>
+                                        <string>gv</string>
+                                        <string>lrc_IQ</string>
+                                        <string>sr_Cyrl_BA</string>
+                                        <string>es_MF</string>
+                                        <string>fr_MC</string>
+                                        <string>cs</string>
+                                        <string>bez_TZ</string>
+                                        <string>es_CR</string>
+                                        <string>asa_TZ</string>
+                                        <string>ar_EH</string>
+                                        <string>fo_DK</string>
+                                        <string>ms_Arab_BN</string>
+                                        <string>ccp</string>
+                                        <string>en_JP</string>
+                                        <string>sbp_TZ</string>
+                                        <string>en_IL</string>
+                                        <string>lt_LT</string>
+                                        <string>mfe</string>
+                                        <string>en_GD</string>
+                                        <string>es_LC</string>
+                                        <string>cy</string>
+                                        <string>ug_CN</string>
+                                        <string>ca_FR</string>
+                                        <string>es_BO</string>
+                                        <string>en_SA</string>
+                                        <string>fr_BL</string>
+                                        <string>bn_IN</string>
+                                        <string>uz_Cyrl_UZ</string>
+                                        <string>lrc_IR</string>
+                                        <string>az_Cyrl</string>
+                                        <string>en_IM</string>
+                                        <string>sw_KE</string>
+                                        <string>en_SB</string>
+                                        <string>pa_Arab</string>
+                                        <string>ur_PK</string>
+                                        <string>haw_US</string>
+                                        <string>ar_SO</string>
+                                        <string>en_IN</string>
+                                        <string>fil</string>
+                                        <string>fr_MF</string>
+                                        <string>en_WS</string>
+                                        <string>es_CU</string>
+                                        <string>es_BQ</string>
+                                        <string>ja_JP</string>
+                                        <string>fy_NL</string>
+                                        <string>en_SC</string>
+                                        <string>yue_Hant_HK</string>
+                                        <string>en_IO</string>
+                                        <string>pt_PT</string>
+                                        <string>en_HK</string>
+                                        <string>en_GG</string>
+                                        <string>fr_MG</string>
+                                        <string>de_LU</string>
+                                        <string>tzm_MA</string>
+                                        <string>es_BR</string>
+                                        <string>en_TH</string>
+                                        <string>en_SD</string>
+                                        <string>nds_DE</string>
+                                        <string>shi_Tfng</string>
+                                        <string>ln_AO</string>
+                                        <string>as_IN</string>
+                                        <string>en_GH</string>
+                                        <string>ms_MY</string>
+                                        <string>ro_RO</string>
+                                        <string>jgo_CM</string>
+                                        <string>es_CW</string>
+                                        <string>dua</string>
+                                        <string>en_UM</string>
+                                        <string>es_BS</string>
+                                        <string>en_SE</string>
+                                        <string>kn_IN</string>
+                                        <string>en_KY</string>
+                                        <string>vun_TZ</string>
+                                        <string>kln</string>
+                                        <string>lrc</string>
+                                        <string>en_GI</string>
+                                        <string>ca_ES</string>
+                                        <string>rof</string>
+                                        <string>pt_CV</string>
+                                        <string>kok</string>
+                                        <string>pt_BR</string>
+                                        <string>ar_DJ</string>
+                                        <string>yi_001</string>
+                                        <string>fi_FI</string>
+                                        <string>zh</string>
+                                        <string>es_PY</string>
+                                        <string>ar_SS</string>
+                                        <string>mua</string>
+                                        <string>sr_Cyrl_ME</string>
+                                        <string>vai_Vaii_LR</string>
+                                        <string>en_001</string>
+                                        <string>nl_NL</string>
+                                        <string>en_TK</string>
+                                        <string>fr_DZ</string>
+                                        <string>en_SG</string>
+                                        <string>ca_AD</string>
+                                        <string>si_LK</string>
+                                        <string>sv_SE</string>
+                                        <string>pt_AO</string>
+                                        <string>vi</string>
+                                        <string>xog_UG</string>
+                                        <string>xog</string>
+                                        <string>en_IS</string>
+                                        <string>nb</string>
+                                        <string>seh_MZ</string>
+                                        <string>es_AR</string>
+                                        <string>sk_SK</string>
+                                        <string>en_SH</string>
+                                        <string>ti_ER</string>
+                                        <string>nd</string>
+                                        <string>az_Cyrl_AZ</string>
+                                        <string>zu</string>
+                                        <string>ne</string>
+                                        <string>nd_ZW</string>
+                                        <string>el_CY</string>
+                                        <string>en_IT</string>
+                                        <string>nl_BQ</string>
+                                        <string>da_GL</string>
+                                        <string>ja</string>
+                                        <string>rm</string>
+                                        <string>fr_ML</string>
+                                        <string>rn</string>
+                                        <string>en_VU</string>
+                                        <string>rof_TZ</string>
+                                        <string>ro</string>
+                                        <string>ebu_KE</string>
+                                        <string>ru_KG</string>
+                                        <string>en_SI</string>
+                                        <string>sg_CF</string>
+                                        <string>mfe_MU</string>
+                                        <string>nl</string>
+                                        <string>brx</string>
+                                        <string>bs_Latn</string>
+                                        <string>fa</string>
+                                        <string>zgh_MA</string>
+                                        <string>en_GM</string>
+                                        <string>shi_Latn</string>
+                                        <string>en_FI</string>
+                                        <string>nn</string>
+                                        <string>en_EE</string>
+                                        <string>ru</string>
+                                        <string>yue</string>
+                                        <string>kam_KE</string>
+                                        <string>fur</string>
+                                        <string>vai_Vaii</string>
+                                        <string>ar_ER</string>
+                                        <string>rw</string>
+                                        <string>ti_ET</string>
+                                        <string>ff</string>
+                                        <string>luo</string>
+                                        <string>fa_AF</string>
+                                        <string>nl_CW</string>
+                                        <string>es_MQ</string>
+                                        <string>en_HR</string>
+                                        <string>en_FJ</string>
+                                        <string>fi</string>
+                                        <string>pt_MO</string>
+                                        <string>be</string>
+                                        <string>en_US</string>
+                                        <string>en_TO</string>
+                                        <string>en_SK</string>
+                                        <string>bg</string>
+                                        <string>ru_BY</string>
+                                        <string>it_IT</string>
+                                        <string>ml_IN</string>
+                                        <string>gsw_CH</string>
+                                        <string>qu_EC</string>
+                                        <string>fo</string>
+                                        <string>sv_FI</string>
+                                        <string>en_FK</string>
+                                        <string>nus</string>
+                                        <string>ta_LK</string>
+                                        <string>vun</string>
+                                        <string>sr_Latn</string>
+                                        <string>es_BZ</string>
+                                        <string>fr</string>
+                                        <string>en_SL</string>
+                                        <string>bm</string>
+                                        <string>es_VC</string>
+                                        <string>ar_BH</string>
+                                        <string>guz</string>
+                                        <string>bn</string>
+                                        <string>bo</string>
+                                        <string>ar_SY</string>
+                                        <string>es_MS</string>
+                                        <string>lo_LA</string>
+                                        <string>ne_NP</string>
+                                        <string>uz_Latn</string>
+                                        <string>be_BY</string>
+                                        <string>es_IC</string>
+                                        <string>sr_Latn_XK</string>
+                                        <string>ar_MA</string>
+                                        <string>pa_Guru_IN</string>
+                                        <string>br</string>
+                                        <string>luy</string>
+                                        <string>kde_TZ</string>
+                                        <string>es_AW</string>
+                                        <string>bs</string>
+                                        <string>fy</string>
+                                        <string>fur_IT</string>
+                                        <string>hu_HU</string>
+                                        <string>ar_AE</string>
+                                        <string>en_HU</string>
+                                        <string>sah_RU</string>
+                                        <string>zh_Hans</string>
+                                        <string>en_FM</string>
+                                        <string>fr_MQ</string>
+                                        <string>ko_KP</string>
+                                        <string>en_150</string>
+                                        <string>en_DE</string>
+                                        <string>ce_RU</string>
+                                        <string>en_CA</string>
+                                        <string>hsb_DE</string>
+                                        <string>sq_AL</string>
+                                        <string>en_TR</string>
+                                        <string>ro_MD</string>
+                                        <string>es_VE</string>
+                                        <string>tg_TJ</string>
+                                        <string>fr_WF</string>
+                                        <string>mt_MT</string>
+                                        <string>kab</string>
+                                        <string>nmg_CM</string>
+                                        <string>ms_SG</string>
+                                        <string>en_GR</string>
+                                        <string>ru_UA</string>
+                                        <string>fr_MR</string>
+                                        <string>zh_Hans_MO</string>
+                                        <string>de_IT</string>
+                                        <string>ccp_BD</string>
+                                        <string>ff_GN</string>
+                                        <string>bs_Cyrl</string>
+                                        <string>tt_RU</string>
+                                        <string>nds_NL</string>
+                                        <string>es_KN</string>
+                                        <string>sw_UG</string>
+                                        <string>yue_Hans</string>
+                                        <string>ko_KR</string>
+                                        <string>en_DG</string>
+                                        <string>bo_IN</string>
+                                        <string>en_CC</string>
+                                        <string>shi_Tfng_MA</string>
+                                        <string>lag</string>
+                                        <string>it_SM</string>
+                                        <string>os_RU</string>
+                                        <string>en_TT</string>
+                                        <string>ms_Arab_MY</string>
+                                        <string>sq_MK</string>
+                                        <string>es_VG</string>
+                                        <string>bem_ZM</string>
+                                        <string>kde</string>
+                                        <string>ar_OM</string>
+                                        <string>kk_KZ</string>
+                                        <string>cgg</string>
+                                        <string>bas</string>
+                                        <string>kam</string>
+                                        <string>wae</string>
+                                        <string>es_MX</string>
+                                        <string>sah</string>
+                                        <string>zh_Hant</string>
+                                        <string>en_GU</string>
+                                        <string>fr_MU</string>
+                                        <string>fr_KM</string>
+                                        <string>ar_LB</string>
+                                        <string>en_BA</string>
+                                        <string>en_TV</string>
+                                        <string>sr_Cyrl</string>
+                                        <string>mzn_IR</string>
+                                        <string>es_VI</string>
+                                        <string>dje</string>
+                                        <string>kab_DZ</string>
+                                        <string>fil_PH</string>
+                                        <string>se_SE</string>
+                                        <string>vai</string>
+                                        <string>hr_HR</string>
+                                        <string>bs_Latn_BA</string>
+                                        <string>nl_AW</string>
+                                        <string>dav</string>
+                                        <string>so_SO</string>
+                                        <string>ar_PS</string>
+                                        <string>en_FR</string>
+                                        <string>uz_Cyrl</string>
+                                        <string>ff_SN</string>
+                                        <string>en_BB</string>
+                                        <string>ki_KE</string>
+                                        <string>en_TW</string>
+                                        <string>naq</string>
+                                        <string>en_SS</string>
+                                        <string>mg_MG</string>
+                                        <string>mas_KE</string>
+                                        <string>en_RO</string>
+                                        <string>en_PG</string>
+                                        <string>mgh</string>
+                                        <string>dyo_SN</string>
+                                        <string>mas</string>
+                                        <string>agq</string>
+                                        <string>bn_BD</string>
+                                        <string>haw</string>
+                                        <string>yi</string>
+                                        <string>nb_NO</string>
+                                        <string>da_DK</string>
+                                        <string>en_DK</string>
+                                        <string>saq</string>
+                                        <string>ug</string>
+                                        <string>cy_GB</string>
+                                        <string>fr_YT</string>
+                                        <string>jmc</string>
+                                        <string>ses_ML</string>
+                                        <string>en_PH</string>
+                                        <string>de_DE</string>
+                                        <string>ar_YE</string>
+                                        <string>es_TC</string>
+                                        <string>bm_ML</string>
+                                        <string>yo</string>
+                                        <string>lkt_US</string>
+                                        <string>uz_Arab_AF</string>
+                                        <string>jgo</string>
+                                        <string>sl_SI</string>
+                                        <string>pt_LU</string>
+                                        <string>uk</string>
+                                        <string>en_CH</string>
+                                        <string>asa</string>
+                                        <string>en_BD</string>
+                                        <string>lg_UG</string>
+                                        <string>nds</string>
+                                        <string>qu_PE</string>
+                                        <string>mgo</string>
+                                        <string>id_ID</string>
+                                        <string>en_NA</string>
+                                        <string>en_GY</string>
+                                        <string>zgh</string>
+                                        <string>pt_MZ</string>
+                                        <string>fr_LU</string>
+                                        <string>dsb</string>
+                                        <string>mas_TZ</string>
+                                        <string>en_DM</string>
+                                        <string>ta_MY</string>
+                                        <string>es_GD</string>
+                                        <string>en_BE</string>
+                                        <string>mg</string>
+                                        <string>ur</string>
+                                        <string>fr_GA</string>
+                                        <string>ka_GE</string>
+                                        <string>nmg</string>
+                                        <string>en_TZ</string>
+                                        <string>eu_ES</string>
+                                        <string>ar_DZ</string>
+                                        <string>id</string>
+                                        <string>so_DJ</string>
+                                        <string>hsb</string>
+                                        <string>yav</string>
+                                        <string>mk</string>
+                                        <string>pa_Arab_PK</string>
+                                        <string>ml</string>
+                                        <string>en_ER</string>
+                                        <string>ig</string>
+                                        <string>se_FI</string>
+                                        <string>mn</string>
+                                        <string>ksb</string>
+                                        <string>uz</string>
+                                        <string>vi_VN</string>
+                                        <string>ii</string>
+                                        <string>qu</string>
+                                        <string>en_PK</string>
+                                        <string>ee</string>
+                                        <string>ast_ES</string>
+                                        <string>yue_Hant</string>
+                                        <string>mr</string>
+                                        <string>ms</string>
+                                        <string>en_ES</string>
+                                        <string>ha_GH</string>
+                                        <string>it_CH</string>
+                                        <string>sq_XK</string>
+                                        <string>mt</string>
+                                        <string>en_CK</string>
+                                        <string>br_FR</string>
+                                        <string>en_BG</string>
+                                        <string>es_GF</string>
+                                        <string>tk_TM</string>
+                                        <string>sr_Cyrl_XK</string>
+                                        <string>ksf</string>
+                                        <string>en_SX</string>
+                                        <string>bg_BG</string>
+                                        <string>en_PL</string>
+                                        <string>af</string>
+                                        <string>el</string>
+                                        <string>cs_CZ</string>
+                                        <string>fr_TD</string>
+                                        <string>zh_Hans_HK</string>
+                                        <string>is</string>
+                                        <string>ksh</string>
+                                        <string>my</string>
+                                        <string>mn_MN</string>
+                                        <string>en</string>
+                                        <string>it</string>
+                                        <string>dsb_DE</string>
+                                        <string>ii_CN</string>
+                                        <string>eo</string>
+                                        <string>iu</string>
+                                        <string>en_ZA</string>
+                                        <string>smn</string>
+                                        <string>en_AD</string>
+                                        <string>ak</string>
+                                        <string>en_RU</string>
+                                        <string>kkj_CM</string>
+                                        <string>am</string>
+                                        <string>es</string>
+                                        <string>et</string>
+                                        <string>uk_UA</string>
+                                    </allowedInputSourceLocales>
+                                </textView>
+                            </subviews>
+                        </clipView>
+                        <scroller key="horizontalScroller" hidden="YES" wantsLayer="YES" verticalHuggingPriority="750" horizontal="YES" id="YVc-5L-ZJj">
+                            <rect key="frame" x="-100" y="-100" width="225" height="15"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                        </scroller>
+                        <scroller key="verticalScroller" hidden="YES" wantsLayer="YES" verticalHuggingPriority="750" horizontal="NO" id="OD1-iL-tH7">
+                            <rect key="frame" x="425" y="0.0" width="15" height="252"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                        </scroller>
+                    </scrollView>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="335" y="119"/>
+        </window>
+        <customView id="D4j-O5-do9">
+            <rect key="frame" x="0.0" y="0.0" width="214" height="16"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+            <subviews>
+                <button hidden="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Hpj-3e-gsU">
+                    <rect key="frame" x="0.0" y="0.0" width="68" height="18"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="radio" title="I2C0" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="5L9-db-XXH">
+                        <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="SelectDevice:" target="Voe-Tx-rLC" id="SKc-az-aiw"/>
+                    </connections>
+                </button>
+                <button hidden="YES" tag="1" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8OW-zW-mDL">
+                    <rect key="frame" x="72" y="0.0" width="68" height="18"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="radio" title="I2C1" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="sGW-YM-o1h">
+                        <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="SelectDevice:" target="Voe-Tx-rLC" id="az3-15-63X"/>
+                    </connections>
+                </button>
+                <button hidden="YES" tag="2" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="jci-Nv-Lrp">
+                    <rect key="frame" x="144" y="0.0" width="68" height="18"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="radio" title="I2C2" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="yhy-fN-UYo">
+                        <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="SelectDevice:" target="Voe-Tx-rLC" id="k4O-Cm-fE6"/>
+                    </connections>
+                </button>
+                <button hidden="YES" tag="3" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7Ii-Am-d8H">
+                    <rect key="frame" x="216" y="0.0" width="68" height="18"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="radio" title="I2C3" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="5eN-bm-OEh">
+                        <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="SelectDevice:" target="Voe-Tx-rLC" id="jNw-j9-PRU"/>
+                    </connections>
+                </button>
+            </subviews>
+            <point key="canvasLocation" x="378" y="517"/>
+        </customView>
+    </objects>
+    <resources>
+        <image name="NSAdvanced" width="32" height="32"/>
+        <image name="NSComputer" width="32" height="32"/>
+        <image name="NSInfo" width="32" height="32"/>
+        <image name="NSMultipleDocuments" width="32" height="32"/>
+        <image name="NSStatusAvailable" width="16" height="16"/>
+        <image name="NSTouchBarFolderCopyToTemplate" width="25" height="18"/>
+        <image name="icon" width="512" height="512"/>
+    </resources>
+</document>

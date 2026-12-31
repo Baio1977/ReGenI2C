@@ -1,0 +1,238 @@
+====================================================================
+GenI2C [V2.0] — Benchmark Completo Su Tutti i DSDT
+====================================================================
+
+[PASS] ACER_A515-52G_Whiskylake_DSDT
+       Device: Device (TPAD) (TPAD) su PCI0.I2C1 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x23 / APIC 0x33)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPAD.aml
+[PASS] ACER_Acer_EX2540_Skylake_DSDT
+       Device: Device (TPAD) (TPAD) su PCI0.I2C0 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x1B / APIC 0x33)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPAD.aml
+[PASS] ACER_Acer_Predator_G9-592_Skylake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] ACER_Aspire_3__A315-53-38F1_KabyLake_-R_DSDT
+       Device: Device (TPAD) (TPAD) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x1B / APIC 0x33)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPAD.aml
+[PASS] ACER_Aspire_5_A515-51G_Kabylake_-R_DSDT
+       Device: Device (TPAD) (TPAD) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x1B / APIC 0x33)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPAD.aml
+[PASS] ACER_Nitro_5_AN515-52_Coffelake_DSDT
+       Device: Device (TPAD) (TPAD) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x23 / APIC 0x33)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPAD.aml
+[PASS] ALLDOCUBE_I7Book_Skylake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-TCS0.aml, SSDT-TPD0.aml
+[PASS] ASUS_F556UQ_Kabylake_DSDT
+       Device: Device (ETPD) (ETPD) su PCI0.I2C1 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x6D / APIC 0x6D)
+       AMLs (3/3): SSDT-ETPD.aml, SSDT-GPI0.aml, SSDT-I2C1-SPED.aml
+[PASS] ASUS_FX753V_Kabylake_HQ_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[SKIP] ASUS_N551GX_Haswell_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] ASUS_N552VW_Skylake_DSDT
+       Device: Device (ETPD) (ETPD) su PCI0.I2C0 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x47 / APIC 0x5F)
+       AMLs (2/2): SSDT-ETPD.aml, SSDT-GPI0.aml
+[SKIP] ASUS_N76VB-T4053H_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] ASUS_ROG_G531GT_DSDT
+       Device: Device (ETPD) (ETPD) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0xB7 / APIC 0x5F)
+       AMLs (2/2): SSDT-ETPD.aml, SSDT-GPI0.aml
+[PASS] ASUS_VivoBook_FL8700JP_Ice_Lake_DSDT
+       Device: Device (ETPD) (ETPD) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x25 / APIC 0x35)
+       AMLs (2/2): SSDT-ETPD.aml, SSDT-GPI0.aml
+[PASS] ASUS_Vivobook_S15_S510ua_DSDT
+       Device: Device (ETPD) (ETPD) su PCI0.I2C1 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x6D / APIC 0x6D)
+       AMLs (3/3): SSDT-ETPD.aml, SSDT-GPI0.aml, SSDT-I2C1-SPED.aml
+[PASS] ASUS_X757UA_Skylake_DSDT
+       Device: Device (ETPD) (ETPD) su PCI0.I2C0 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x55 / APIC 0x6D)
+       AMLs (2/2): SSDT-ETPD.aml, SSDT-GPI0.aml
+[PASS] ASUS_XF556U_Skylake_DSDT
+       Device: Device (ETPD) (ETPD) su PCI0.I2C0 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x55 / APIC 0x6D)
+       AMLs (2/2): SSDT-ETPD.aml, SSDT-GPI0.aml
+[PASS] CHUWI_Corebook_Pro_Skylake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] CHUWI_Corebook_X_i5-8259U_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] DELL_G15_5510_Comet_lake__DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C1-SPED.aml, SSDT-TPD0.aml
+[SKIP] DELL_Latitude_3400_DSDT -> Nessun dispositivo I2C HID rilevato
+[SKIP] DELL_Latitude_5300_Whiskylake_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] DELL_Latitude_5400_KabyLake_-R_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] DELL_Latitude_7389_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] DELL_Latitude_7390_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] DELL_Latitude_7490_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] DELL_Latitude_Exx50_Brodwell_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x27)
+       AMLs (1/1): SSDT-TPD0.aml
+[PASS] DELL_Precision_7710_KabyLake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[SKIP] DELL_Precision_M3800__DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] DELL_Precision_M4800_Haswell_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x27)
+       AMLs (1/1): SSDT-TPD0.aml
+[SKIP] DELL_Vostro_5490_Cometlake_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] DELL_Vostro_5568_Kabylake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x1B / APIC 0x21)
+       AMLs (2/2): SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[SKIP] DELL_XPS_9300_Ice_Lake_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] DELL_XPS_9350_Skylake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] DELL_XPS_9360_Kabylake__DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] DELL_XPS_9500__CometLake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C1 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C1-SPED.aml, SSDT-TPD0.aml
+[PASS] DELL_XPS_9560_KabyLake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] DELL_XPS_9570_Coffee-Lake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] DELL_XPS_9730_Raptor-Lake_DSDT
+       Device: Device (TPD0) (TPD0) su PC00.I2C1 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C1-SPED.aml, SSDT-TPD0.aml
+[SKIP] HP_HP_14_Pavilion__CE0029nl_Kabylake_-r_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] HP_HP_14_Pavillon_CE2074NL_Whiskylake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C2 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] HP_HP_15_BS030NL_Kabylake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] HP_HP_15_BS112NL_(ENERGY_STAR)_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] HP_HP_15_DA0190NL_Kabylake_R_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] HP_HP_15_Omen_Cometlake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] HP_HP_15_Omen_DC_Coffeelake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[SKIP] HP_HP_15_Pavilion-N249ls_Haswell_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] HP_HP_15_Pavilion_Whiskylake_DSDT
+       Device: Device (TPAD) (TPAD) su PCI0.I2C0 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x32 / APIC 0x4A)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPAD.aml
+[SKIP] HP_HP_15_ay006nl_Skylake_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] HP_HP_15_r230nl_Brodwell_DSDT
+       Device: Device (TPL1) (TPL1) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x22)
+       AMLs (1/1): SSDT-TPL1.aml
+[PASS] HP_HP_250G7_DSDT
+       Device: Device (TPAD) (TPAD) su PCI0.I2C1 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x23 / APIC 0x33)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C1-SPED.aml, SSDT-TPAD.aml
+[PASS] HP_HP_250G8_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[SKIP] HP_HP_250_G5_DSDT -> Nessun dispositivo I2C HID rilevato
+[SKIP] HP_HP_810G2__DSDT -> Nessun dispositivo I2C HID rilevato
+[SKIP] HP_HP_840_G1_Haswell_DSDT -> Nessun dispositivo I2C HID rilevato
+[SKIP] HP_HP_840_G2_Brodwell_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] HP_HP_ELiteBook_820_G3_+_HD520_DSDT
+       Device: Device (TPL0) (TPL0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPL0.aml
+[SKIP] HP_HP_Elitebook_820_G2_con_i5-5300U_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] HP_HP_Pavilion_X360-cd0080tu_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] HP_HP_Probook_430_G5_KabyLake_-R_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[SKIP] HP_HP_Probook_450_G2_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] HP_HP_Probook_450_G4_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] HP_HP_Spectre_Pro_X360_G2_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] HUAWEI_Matebook_D14_2018_KabiLake_-R_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] HUAWEI_Matebook_D14_2020_Comet_Lake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C3 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C3-SPED.aml, SSDT-TPD0.aml
+[PASS] LENOVO-Yoga-720-13ikb-KabiLake-DSDT
+       Device: Device (TPAD) (TPAD) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x38 / APIC 0x50)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPAD.aml
+[SKIP] LENOVO_IdeaPad_110-15ISK_Skylake_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] LENOVO_IdeaPad_L340_15IRH_Gaming__DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C1 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C1-SPED.aml, SSDT-TPD0.aml
+[PASS] LENOVO_IdeaPad_V110_15ISK_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[SKIP] LENOVO_Ideapad_100_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] LENOVO_Ideapad_330-15ICH_-_i5_8300H_-_GTX_1050_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C1 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C1-SPED.aml, SSDT-TPD0.aml
+[PASS] LENOVO_Ideapad_330s_15IKB_Cometlake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] LENOVO_Ideapad_Gaming_3i_i5-10300H_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] LENOVO_Ideapad_S540_14IWL_DSDT
+       Device: Device (TPAD) (TPAD) su PCI0.I2C0 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x38 / APIC 0x50)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPAD.aml
+[PASS] LENOVO_Legion_5i_Cometlake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C1 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C1-SPED.aml, SSDT-TPD0.aml
+[PASS] LENOVO_Legion_Y520_Kabylake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[SKIP] LENOVO_ThinkPad_X240_Hanswell_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] LENOVO_Thinkpad_L15_CometLake_DSDT
+       Device: Device (TPL1) (TPL1) su PCI0.I2C2 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C2-SPED.aml, SSDT-TPL1.aml
+[SKIP] LENOVO_Thinkpad_L420_SandyBridge_DSDT -> Nessun dispositivo I2C HID rilevato
+[SKIP] LENOVO_X131_Ivy_Bridge_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] LENOVO_Yoga_530_Kabylake_-r_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[PASS] LENOVO_Yoga_720_15IKB_KabyLake_DSDT
+       Device: Device (TPAD) (TPAD) su PCI0.I2C2 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x1B / APIC 0x33)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C2-SPED.aml, SSDT-TPAD.aml
+[PASS] LENOVO_Yoga_900_Skylake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 0 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] LENOVO_Yoga_C640_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C1 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C1-SPED.aml, SSDT-TPD0.aml
+[PASS] LENOVO_Yoga_slim_7_IceLake__DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C1 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C1-SPED.aml, SSDT-TPD0.aml
+[SKIP] LENOVO_Z70-80_Brodwell_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] Lenovo_V13015IKB Kabylake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+[SKIP] MSI_GE63_RAIDER_RGB_8RE_Coffelake_DSDT -> Nessun dispositivo I2C HID rilevato
+[PASS] MSI_MSI_Modern_14_Coffelake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] X1_Tablet_3Gen_DSDT
+       Device: Device (TPL0) (TPL0) su PCI0.I2C1 | CPUChoice: 2 | Mode: Interrupt (GPIO 0x67 / APIC 0x67)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C1-SPED.aml, SSDT-TPL0.aml
+[PASS] XIAOMI_Mi_Gaming_Coffelake_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (2/2): SSDT-GPI0.aml, SSDT-TPD0.aml
+[PASS] XIAOMI_Pro_KabyLake_-R_DSDT
+       Device: Device (TPD0) (TPD0) su PCI0.I2C0 | CPUChoice: 1 | Mode: Interrupt (GPIO 0x0 / APIC 0x0)
+       AMLs (3/3): SSDT-GPI0.aml, SSDT-I2C0-SPED.aml, SSDT-TPD0.aml
+
+====================================================================
+RIEPILOGO: Totale=92 | PASS=69 | FAIL=0 | SKIP=23
+====================================================================

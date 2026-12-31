@@ -1,0 +1,62 @@
+name: "Laptop DSDT Report / Submit OEM DSDT"
+description: "Allega il DSDT del tuo laptop (DSDT.aml / DSDT.dsl) con i riferimenti hardware per test e supporto ACPI"
+title: "[DSDT] <Marca e Modello Laptop> - <Generazione CPU>"
+labels: ["dsdt-report", "acpi"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per contribuire alla suite di compatibilità ACPI di **GenI2C**!
+        Compila i riferimenti del tuo laptop e allega un archivio `.zip` con `DSDT.aml` (o `DSDT.dsl`) e gli SSDT generati da GenI2C.
+
+  - type: input
+    id: laptop_model
+    attributes:
+      label: "Laptop Brand & Model / Marca e Modello"
+      placeholder: "es. Xiaomi Mi Notebook Pro 15.6 / Dell XPS 15 9570 / Lenovo Yoga C640"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: cpu_gen
+    attributes:
+      label: "Intel CPU Generation / Generazione CPU"
+      options:
+        - "Broadwell / Haswell (4th-5th Gen)"
+        - "Skylake (6th Gen)"
+        - "Kaby Lake / Kaby Lake-R (7th-8th Gen)"
+        - "Coffee Lake / Whiskey Lake (8th-9th Gen)"
+        - "Ice Lake / Comet Lake (10th Gen)"
+        - "Tiger Lake (11th Gen - PC00)"
+        - "Alder Lake / Raptor Lake (12th-14th Gen - PC00)"
+        - "Other / Altro"
+    validations:
+      required: true
+
+  - type: input
+    id: trackpad_controller
+    attributes:
+      label: "I2C Device & Trackpad/Touchscreen Controller (opzionale)"
+      placeholder: "es. TPD0 su PCI0.I2C0 - ELAN / Synaptics / Alps / Goodix"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: mode_tested
+    attributes:
+      label: "Mode Tested / Modalità Testata"
+      options:
+        - "Interrupt Mode (GPIO / APIC)"
+        - "Polling Mode (I2C-only)"
+        - "Both / Entrambe"
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments_notes
+    attributes:
+      label: "Attach DSDT (.zip) & Notes / Allega DSDT (.zip) e Note"
+      description: "Trascina qui lo ZIP contenente DSDT.aml / DSDT.dsl + la cartella generata da GenI2C (SSDT-*.dsl e OC-ACPI-Patch.plist)."
+      placeholder: "Trascina qui il file .zip e descrivi brevemente l'esito su macOS..."
+    validations:
+      required: true

@@ -1,0 +1,104 @@
+name: CI
+
+on:
+  push:
+    paths-ignore:
+      - '**.md'
+      - 'LICENSE'
+      - '.gitignore'
+  pull_request:
+    paths-ignore:
+      - '**.md'
+      - 'LICENSE'
+      - '.gitignore'
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  codeql:
+    if: github.event_name != 'release'
+    runs-on: macos-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: swift
+          build-mode: manual
+      - name: Build for analysis
+        run: xcodebuild -project GenI2C.xcodeproj -scheme GenI2C -configuration Debug CODE_SIGNING_ALLOWED=NO build
+      - uses: github/codeql-action/analyze@v4
+
+  build:
+    name: Build
+    runs-on: macos-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Validate saved ACPI fixtures
+        env:
+          GENI2C_IASL: ${{ github.workspace }}/GenI2C/iasl
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Build Debug & Release (Universal)
+        run: |
+          xcodebuild -project GenI2C.xcodeproj -scheme GenI2C -configuration Debug ARCHS="arm64 x86_64" ONLY_ACTIVE_ARCH=NO CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO CONFIGURATION_BUILD_DIR="$PWD/build/Debug" build
+          xcodebuild -project GenI2C.xcodeproj -scheme GenI2C -configuration Release ARCHS="arm64 x86_64" ONLY_ACTIVE_ARCH=NO CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO CONFIGURATION_BUILD_DIR="$PWD/build/Release" build
+          codesign --force --deep --sign - "$PWD/build/Debug/GenI2C.app"
+          codesign --force --deep --sign - "$PWD/build/Release/GenI2C.app"
+
+      - name: Package DMG and ZIP
+        run: |
+          mkdir -p build/dist build/Release-App build/Debug-App
+          cp -R build/Release/GenI2C.app build/Release-App/
+          cp -R build/Debug/GenI2C.app build/Debug-App/
+          VERSION=$(/usr/libexec/PlistBuddy -c "Print CFBundleShortVersionString" build/Release-App/GenI2C.app/Contents/Info.plist)
+          echo "Building version: $VERSION"
+          hdiutil create -volname "GenI2C ${VERSION}" -srcfolder build/Release-App -ov -format UDZO "build/dist/GenI2C-${VERSION}-Release.dmg"
+          hdiutil create -volname "GenI2C ${VERSION} Debug" -srcfolder build/Debug-App -ov -format UDZO "build/dist/GenI2C-${VERSION}-Debug.dmg"
+          ditto -c -k --sequesterRsrc --keepParent build/Release-App/GenI2C.app "build/dist/GenI2C-${VERSION}-Release.zip"
+
+      - name: Upload Artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: GenI2C-Artifacts
+          path: build/dist/*
+          if-no-files-found: error
+
+      - name: Publish Pre-release in Releases Section
+        if: github.event_name == 'push' && github.ref != 'refs/heads/main' && github.ref != 'refs/heads/master'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH_NAME="${GITHUB_REF_NAME}"
+          TAG_NAME="pre-${BRANCH_NAME//\//-}"
+          NOTES="Automated pre-release build from branch \`${BRANCH_NAME}\` (${GITHUB_SHA::7})."
+          if gh release view "$TAG_NAME" >/dev/null 2>&1; then
+            gh release edit "$TAG_NAME" \
+              --prerelease \
+              --target "$GITHUB_SHA" \
+              --title "GenI2C Pre-release (${BRANCH_NAME})" \
+              --notes "$NOTES"
+            gh release upload "$TAG_NAME" build/dist/* --clobber
+          else
+            gh release create "$TAG_NAME" build/dist/* \
+              --prerelease \
+              --target "$GITHUB_SHA" \
+              --title "GenI2C Pre-release (${BRANCH_NAME})" \
+              --notes "$NOTES"
+          fi
+
+      - name: Upload to Release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload "${{ github.ref_name }}" build/dist/* --clobber
