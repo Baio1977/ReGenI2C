@@ -2381,7 +2381,7 @@ class AppDelegate: NSObject, NSApplicationDelegate, NSTextFieldDelegate {
     }
     
     func updateDockIconWithVersionBadge() {
-        let ver = (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "1.0.0"
+        let ver = (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "1.0.1"
         let labelText = "V\(ver)"
         let baseIcon = NSApplication.shared.applicationIconImage ?? NSWorkspace.shared.icon(forFile: Bundle.main.bundlePath)
         let size = NSSize(width: 512, height: 512)
@@ -2456,7 +2456,7 @@ class AppDelegate: NSObject, NSApplicationDelegate, NSTextFieldDelegate {
             configureMainWindow(firstWin)
             firstWin.center()
         }
-        let minorVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.0"
+        let minorVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.1"
         Version.stringValue = "Version \(minorVersion)"
         
         let attention = NSAlert()

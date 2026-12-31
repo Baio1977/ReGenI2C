@@ -79,20 +79,21 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           BRANCH_NAME="${GITHUB_REF_NAME}"
-          TAG_NAME="pre-${BRANCH_NAME//\//-}"
-          NOTES="Automated pre-release build from branch \`${BRANCH_NAME}\` (${GITHUB_SHA::7})."
+          APP_VERSION=$(grep -m1 -E '^[[:space:]]*MARKETING_VERSION' GenI2C.xcodeproj/project.pbxproj | sed -E 's/.*= ([^;]+);.*/\1/')
+          TAG_NAME="pre-${APP_VERSION}"
+          NOTES="Automated pre-release ${APP_VERSION} from branch \`${BRANCH_NAME}\` (${GITHUB_SHA::7})."
           if gh release view "$TAG_NAME" >/dev/null 2>&1; then
             gh release edit "$TAG_NAME" \
               --prerelease \
               --target "$GITHUB_SHA" \
-              --title "GenI2C Pre-release (${BRANCH_NAME})" \
+              --title "ReGenI2C Pre-release ${APP_VERSION}" \
               --notes "$NOTES"
             gh release upload "$TAG_NAME" build/dist/* --clobber
           else
             gh release create "$TAG_NAME" build/dist/* \
               --prerelease \
               --target "$GITHUB_SHA" \
-              --title "GenI2C Pre-release (${BRANCH_NAME})" \
+              --title "ReGenI2C Pre-release ${APP_VERSION}" \
               --notes "$NOTES"
           fi
 
