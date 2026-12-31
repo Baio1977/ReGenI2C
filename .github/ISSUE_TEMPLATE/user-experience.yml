@@ -1,0 +1,51 @@
+name: "Share your experience / Condividi la tua esperienza"
+description: "Racconta come ReGenI2C ha funzionato sul tuo laptop (touchpad/touchscreen funzionanti, problemi, consigli)"
+title: "[Experience] <Marca e Modello Laptop> - <macOS>"
+labels: ["user-experience"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per condividere la tua esperienza con **ReGenI2C**! / Thanks for sharing your experience!
+        Il tuo racconto aiuta altri utenti con lo stesso hardware.
+
+  - type: input
+    id: laptop_model
+    attributes:
+      label: "Laptop Brand & Model / Marca e Modello"
+      placeholder: "es. Lenovo Yoga C640"
+    validations:
+      required: true
+
+  - type: input
+    id: macos_version
+    attributes:
+      label: "macOS version / Versione macOS"
+      placeholder: "es. macOS 14.5 Sonoma"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: result
+    attributes:
+      label: "Result / Risultato"
+      options:
+        - "Funziona perfettamente / Works perfectly"
+        - "Funziona parzialmente / Partially works"
+        - "Non funziona / Doesn't work"
+    validations:
+      required: true
+
+  - type: textarea
+    id: experience
+    attributes:
+      label: "Your experience / La tua esperienza"
+      description: "Cosa hai fatto, cosa ha funzionato, eventuali problemi o consigli per altri utenti."
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: "ReGenI2C version / Versione"
+      placeholder: "es. 1.0.0"

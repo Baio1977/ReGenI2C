@@ -143,6 +143,14 @@ Rilasciato sotto [Licenza MIT](LICENSE).
 
 ---
 
+## Esperienze degli Utenti
+
+ReGenI2C ha funzionato sul tuo laptop? Raccontaci com'è andata: cosa ha funzionato, cosa no e qualche consiglio per chi ha lo stesso hardware.
+
+**[Condividi la tua esperienza](https://github.com/Baio1977/ReGenI2C/issues/new?template=user-experience.yml)** · **[Leggi le esperienze degli altri utenti](https://github.com/Baio1977/ReGenI2C/issues?q=label%3Auser-experience)**
+
+---
+
 ## Crediti e Ringraziamenti
 
 - **Bat.bat** [(@williambj1)](https://github.com/williambj1) — Idea originale e implementazione in **Visual Basic .NET**

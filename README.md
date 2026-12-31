@@ -143,6 +143,14 @@ Released under the [MIT License](/LICENSE).
 
 ---
 
+## User Experiences
+
+Did ReGenI2C work on your laptop? Tell us how it went — what worked, what didn't, and any tips for others with the same hardware.
+
+**[Share your experience](https://github.com/Baio1977/ReGenI2C/issues/new?template=user-experience.yml)** · **[Read other users' experiences](https://github.com/Baio1977/ReGenI2C/issues?q=label%3Auser-experience)**
+
+---
+
 ## Credits & Acknowledgments
 
 - **Bat.bat** [(@williambj1)](https://github.com/williambj1) — Original idea and **Visual Basic .NET** implementation
