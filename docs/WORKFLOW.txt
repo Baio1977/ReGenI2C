@@ -1,0 +1,46 @@
+SCHEMA DI LAVORO DEL PROGETTO (riutilizzabile)
+==============================================
+
+1. RAMI
+   - main : ramo stabile. Riceve le modifiche solo alla fine, quando tutto
+            e' testato. Non si fanno merge su main durante lo sviluppo.
+   - dev  : ramo di sviluppo. Tutti i commit di lavoro vanno qui.
+            Da dev parte il pre-release automatico (es. pre-1.0.1).
+
+2. VERSIONI
+   - La versione dell'app (Info.plist / progetto Xcode) decide il tag.
+   - Sviluppo di 1.0.1  -> pre-release "pre-1.0.1" (aggiornato a ogni push utile).
+   - Rilascio finale    -> merge dev -> main, poi tag/release "V1.0.1".
+
+3. CI (.github/workflows/main.yml)
+   - Parte SOLO se cambiano file dell'app: GenI2C/** e GenI2C.xcodeproj/**
+     (push e pull request).
+   - NON parte per: README, *.md, LICENSE, .gitignore, docs, .github, test.
+   - Parte anche a mano (workflow_dispatch) e alla pubblicazione di una release.
+   - Cosa fa: analisi CodeQL, build Debug/Release, pubblicazione asset
+     (.dmg / .zip) nel pre-release.
+
+4. DOCUMENTAZIONE
+   - README.md (EN) e README_IT.md (IT) vanno tenuti allineati.
+   - Guide in docs/ (EN, IT, ES, RU).
+   - Modifiche solo di documentazione non fanno partire la CI.
+
+5. FEEDBACK DEGLI UTENTI
+   - Modulo issue "Share your experience" (.github/ISSUE_TEMPLATE/user-experience.yml)
+     con etichetta "user-experience".
+   - Altri moduli: bug_report, feature_request, dsdt-report.
+   - Le esperienze si leggono filtrando le issue per etichetta user-experience.
+
+6. FLUSSO OPERATIVO
+   1) Lavora e fai commit su dev.
+   2) Push su dev: se hai toccato il codice dell'app, la CI aggiorna il pre-release.
+   3) Scarica gli asset dal pre-release e testa l'app.
+   4) Correggi eventuali bug su dev e ripeti.
+   5) A test finiti: merge dev -> main e rilascio finale.
+   6) Pulizia: le vecchie esecuzioni delle Actions si possono cancellare
+      (Actions -> run -> "Delete workflow run"); non incidono sul codice.
+
+7. NOTE
+   - Non cancellare l'ultima run in corso: e' quella che aggiorna il pre-release.
+   - Per portare questo schema in un altro progetto: copia questo file e
+     adatta nomi di cartelle (percorsi della CI), versione e nomi dei rami.
