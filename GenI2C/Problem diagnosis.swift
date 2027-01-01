@@ -68,8 +68,23 @@ private func runCommand(_ launchPath: String, arguments: [String], timeoutSecond
     return String(data: collected, encoding: .utf8) ?? ""
 }
 
+// kextstat is deprecated; prefer kmutil and fall back when it is unavailable or returns nothing.
+func LoadedKextListing(bundleID: String? = nil) -> String {
+    var kmArgs = ["showloaded", "--variant-suffix", "release"]
+    var ksArgs: [String] = []
+    if let id = bundleID {
+        kmArgs += ["-b", id]
+        ksArgs = ["-b", id]
+    }
+    if FileManager.default.isExecutableFile(atPath: "/usr/bin/kmutil") {
+        let out = runCommand("/usr/bin/kmutil", arguments: kmArgs)
+        if out.contains("Name (Version)") { return out }
+    }
+    return runCommand("/usr/sbin/kextstat", arguments: ksArgs)
+}
+
 func ParseLoadedKexts() -> [(bundleID: String, version: String, address: String)] {
-    let raw = runCommand("/usr/sbin/kextstat", arguments: [])
+    let raw = LoadedKextListing()
     var results: [(bundleID: String, version: String, address: String)] = []
     for line in raw.components(separatedBy: "\n") {
         let trimmed = line.trimmingCharacters(in: .whitespaces)
@@ -260,15 +275,15 @@ func DiagnosisCPU() -> Bool {
 }
 
 func DiagnosisAppleIntel() -> (Bool, Bool) {
-    let lpssI2C = runCommand("/usr/sbin/kextstat", arguments: ["-b", "com.apple.driver.AppleIntelLpssI2C"])
+    let lpssI2C = LoadedKextListing(bundleID: "com.apple.driver.AppleIntelLpssI2C")
         .components(separatedBy: "\n").filter { !$0.isEmpty }
-    let lpssController = runCommand("/usr/sbin/kextstat", arguments: ["-b", "com.apple.driver.AppleIntelLpssI2CController"])
+    let lpssController = LoadedKextListing(bundleID: "com.apple.driver.AppleIntelLpssI2CController")
         .components(separatedBy: "\n").filter { !$0.isEmpty }
     return (lpssI2C.count > 1, lpssController.count > 1)
 }
 
 func DiagnosisVoodooI2C() -> Bool {
-    let out = runCommand("/usr/sbin/kextstat", arguments: ["-b", "com.alexandred.VoodooI2C"])
+    let out = LoadedKextListing(bundleID: "com.alexandred.VoodooI2C")
         .components(separatedBy: "\n").filter { !$0.isEmpty }
     return out.count > 1
 }
@@ -300,7 +315,7 @@ func BuildI2CLogPredicate() -> String {
         "UPDD", "VoodooRMI", "VoodooSMBus", "AppleIntelLpssI2C"
     ]
     let msgClauses = tokens.map { "(eventMessage CONTAINS[c] \"\($0)\")" }.joined(separator: " OR ")
-    return "(subsystem == \"com.baio1977.AlpsHID\") OR (subsystem == \"com.blankmac.AlpsHID\") OR (subsystem BEGINSWITH \"com.alexandred.Voodoo\") OR ((process == \"kernel\") AND (\(msgClauses)))"
+    return "(subsystem == \"com.baio1977.AlpsHID\") OR (subsystem == \"com.blankmac.AlpsHID\") OR (subsystem BEGINSWITH \"com.alexandred.Voodoo\") OR (subsystem BEGINSWITH \"org.coolstar.Voodoo\") OR (subsystem BEGINSWITH \"me.kishorprins.Voodoo\") OR (subsystem BEGINSWITH \"as.acidanthera.voodoo\") OR (senderImagePath CONTAINS[c] \"Voodoo\") OR (senderImagePath CONTAINS[c] \"AlpsHID\") OR ((process == \"kernel\") AND (\(msgClauses)))"
 }
 
 func FetchI2CKernelLogs(includeInfo: Bool, includeDebug: Bool, filterPacketFlood: Bool) -> [String] {
@@ -346,6 +361,7 @@ func IdentifyTouchpadVendor(vid: Int) -> String {
     case 0x27C6: return "Goodix"
     case 0x03EB: return "Atmel"
     case 0x2808: return "FTE"
+    case 0x056A: return "Wacom"
     case 0x05AC: return "Apple / VoodooInput MT2"
     default: return "Unknown"
     }
@@ -370,7 +386,7 @@ func ExtractIORegProperties(_ ioregOutput: String, keys: [String]) -> [String: S
 }
 
 func FetchAllIOServiceTree() -> String {
-    return runCommand("/usr/sbin/ioreg", arguments: ["-p", "IOService", "-l", "-w", "200"], timeoutSeconds: 8.0)
+    return runCommand("/usr/sbin/ioreg", arguments: ["-p", "IOService", "-l", "-w", "0"], timeoutSeconds: 8.0)
 }
 
 func ExtractIORegClassSection(from tree: String, className: String, maxLines: Int = 60) -> String {
@@ -483,7 +499,12 @@ func BuildUniversalI2CTelemetrySummary(preloadedTree: String? = nil) -> String {
         out.append(pmSummary)
     }
 
-    return out.joined(separator: "\n")
+    let joined = out.joined(separator: "\n")
+    if joined.contains("TouchScreen") && !joined.contains("TouchPad") {
+        // Touchscreens also go through the MT2 simulator; label them so they are not read as trackpads.
+        return "Device Type: Touchscreen\n" + joined.replacingOccurrences(of: "MT2 Matrix:", with: "Touchscreen MT2 Matrix:")
+    }
+    return joined
 }
 
 func DecodeHIDUsagePair(page: Int, usage: Int) -> String {
@@ -907,7 +928,7 @@ func GenerateHardwareAndDSDTInfoReport() -> String {
 
     lines.append("\n[3] PCI I2C / LPSS / INPUT CONTROLLERS (IODeviceTree)")
     lines.append("----------------------------------------------------------")
-    let pciTree = runCommand("/usr/sbin/ioreg", arguments: ["-p", "IODeviceTree", "-l", "-w", "180"], timeoutSeconds: 6.0)
+    let pciTree = runCommand("/usr/sbin/ioreg", arguments: ["-p", "IODeviceTree", "-l", "-w", "0"], timeoutSeconds: 6.0)
     let pciLines = pciTree.components(separatedBy: "\n")
     var idx = 0
     while idx < pciLines.count {
@@ -928,7 +949,7 @@ func GenerateHardwareAndDSDTInfoReport() -> String {
 
     lines.append("\n[4] ACPI PLANE NODES (I2C / GPIO / TRACKPAD / XOSI)")
     lines.append("----------------------------------------------------------")
-    let acpiPlane = runCommand("/usr/sbin/ioreg", arguments: ["-p", "IOACPIPlane", "-l", "-w", "180"], timeoutSeconds: 6.0)
+    let acpiPlane = runCommand("/usr/sbin/ioreg", arguments: ["-p", "IOACPIPlane", "-l", "-w", "0"], timeoutSeconds: 6.0)
     let acpiLines = acpiPlane.components(separatedBy: "\n")
     var aIdx = 0
     while aIdx < acpiLines.count {

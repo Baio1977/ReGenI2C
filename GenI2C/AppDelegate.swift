@@ -2484,13 +2484,7 @@ class AppDelegate: NSObject, NSApplicationDelegate, NSTextFieldDelegate {
         CPUModel.waitUntilExit()
         CPUInfo = (String(data: CPUdata, encoding: .utf8) ?? "Unknown").trimmingCharacters(in: .whitespacesAndNewlines)
         CPUModelLabel.stringValue += CPUInfo
-        let kextstat = Process()
-        let pipe1 = Pipe()
-        kextstat.standardOutput = pipe1
-        kextstat.launchPath = "/usr/sbin/kextstat"
-        kextstat.arguments = ["-b", "com.alexandred.VoodooI2C"]
-        kextstat.launch()
-        let kextdata = pipe1.fileHandleForReading.readDataToEndOfFile()
+        let kextdata = Data(LoadedKextListing(bundleID: "com.alexandred.VoodooI2C").utf8)
         let kextStrings = String(data: kextdata, encoding: String.Encoding.utf8)!.components(separatedBy: "\n")
         if kextStrings.count <= 2 {
             Gen4ThisComputer.isEnabled = false
